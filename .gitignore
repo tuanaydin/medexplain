@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+data/pdf/
+tracker.db
+test_results.zip
+data/leaflets/

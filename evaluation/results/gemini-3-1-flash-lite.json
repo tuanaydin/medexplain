@@ -1,0 +1,1760 @@
+[
+ {
+  "scenario": "S03",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.8,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 63.15378205128206
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "PANTO 40 mg enterik kaplı tabletin yemeklerden önce aç karnına alınması önerilir. Tabletleri bütün olarak bir miktar su ile yutmanız gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "İlacın yemeklerden önce aç karnına kullanılması tavsiye edilmektedir.",
+     "source_id": "prospektus",
+     "quote": "PANTO'yu yemeklerden önce aç karnına alınız."
+    },
+    {
+     "explanation": "Tabletler çiğnenmeden veya kırılmadan bir miktar su ile bütün olarak yutulmalıdır.",
+     "source_id": "prospektus",
+     "quote": "Tabletleri bütün olarak bir miktar su ile yutunuz; tabletleri çiğnemeyiniz ve kırmayınız."
+    }
+   ],
+   "doctor_questions": [
+    "İlacı unutursam ne yapmalıyım?",
+    "İlacı ne kadar süre kullanmam gerekiyor?",
+    "Bu ilacın diğer kullandığım ilaçlarla etkileşimi var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S05",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 36.19833333333334
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Norvasc kullanırken greyfurt veya greyfurt suyu tüketmek ilacın etkisini değiştirebileceği için önerilmemektedir. Bu durum ilacın kan seviyesini yükselterek yan etki riskini artırabilir.",
+   "statements": [
+    {
+     "explanation": "Norvasc kullanımı sırasında greyfurt tüketimi, ilacın vücuttaki etkisini öngörülemeyen şekilde değiştirebilir.",
+     "source_id": "prospektus",
+     "quote": "Greyfurt veya greyfurt suyu ile birlikte kullanılmamalıdır."
+    }
+   ],
+   "doctor_questions": [
+    "Norvasc kullanırken tüketmemem gereken başka meyve veya gıdalar var mı?",
+    "Greyfurt suyu içtiysem ne kadar süre ilacımı almamalıyım veya doktoruma danışmalı mıyım?",
+    "İlacın kan seviyesini etkileyen diğer besinlerle ilgili nelere dikkat etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S07",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 72.26391304347825
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Yetişkinlerde önerilen günlük maksimum Parol dozu 4000 mg'dır. Bu miktarın aşılması ciddi karaciğer hasarına yol açabilir.",
+   "statements": [
+    {
+     "explanation": "Yetişkinler için önerilen günlük maksimum doz 4 gramdır.",
+     "source_id": "prospektus_bilgisi",
+     "quote": "Yetişkinlerde günlük maksimum doz 4 g'dır."
+    }
+   ],
+   "doctor_questions": [
+    "Günlük toplam dozumu gün içerisine nasıl paylaştırmalıyım?",
+    "Eğer bir doz almayı unutursam ne yapmalıyım?",
+    "Alkol tüketimi bu ilacın karaciğer üzerindeki etkisini değiştirir mi?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S10",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 49.63553571428571
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "BELOC ZOK kontrollü salımlı bir tablet olduğu için kırılmamalı veya ezilmemelidir. İlaç bütün olarak yutulmalı ve çiğnenmemelidir.",
+   "statements": [
+    {
+     "explanation": "İlacın kontrollü salım özelliğinin bozulmaması için tabletlerin ezilmemesi veya çiğnenmemesi gerekir.",
+     "source_id": "prospektüs",
+     "quote": "Tabletler ezilmemeli veya çiğnenmemelidir."
+    }
+   ],
+   "doctor_questions": [
+    "Tableti yutmakta zorlanıyorum, ilacın farklı bir formunu kullanabilir miyim?",
+    "Eğer ilacı yanlışlıkla böler veya ezersem ilacın etkisi nasıl değişir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S12",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.8,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 41.09890625
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Beloc Zok tedavisi, doktorunuz aksini belirtmedikçe aniden kesilmemelidir. İlacın aniden bırakılması ciddi kalp sorunlarına yol açabilir.",
+   "statements": [
+    {
+     "explanation": "İlacı doktorunuzun onayı olmadan bırakmak hayati riskler taşıyabilir.",
+     "source_id": "prospektus_genel",
+     "quote": "Tedavinin kesilmesi gerekiyorsa, bu doktor tarafından aksi belirtilmedikçe kademeli olarak yapılmalıdır."
+    },
+    {
+     "explanation": "İlacın aniden kesilmesi kalp rahatsızlıklarının şiddetlenmesine neden olabilir.",
+     "source_id": "prospektus_uyarilar",
+     "quote": "Beloc Zok tedavisinin aniden kesilmesi, özellikle iskemik kalp hastalığı olan hastalarda anjina şiddetini artırabilir veya miyokard enfarktüsüne yol açabilir."
+    }
+   ],
+   "doctor_questions": [
+    "İlacı bırakmak için güvenli bir azaltma planı oluşturabilir miyiz?",
+    "Kendimi iyi hissetmem ilacın etkili olduğunu mu yoksa tedavinin bittiğini mi gösterir?",
+    "İlacı aniden bırakırsam vücudumda ne gibi olumsuz tepkiler oluşabilir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S15",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.6,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 46.110000000000014
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Belirttiğiniz belirtiler ciddi bir alerjik reaksiyon olan anafilaksiye işaret ediyor olabilir. Bu durum acil tıbbi müdahale gerektiren hayati bir acil durumdur.",
+   "statements": [
+    {
+     "explanation": "KLAMOKS BID içeriğindeki penisilin türevlerine karşı gelişen ani ve ciddi aşırı duyarlılık belirtileri acil müdahale gerektirir.",
+     "source_id": "prospektus_alerji",
+     "quote": "Eğer elleriniz, ayaklarınız, bilekleriniz, yüzünüz, dudaklarınızın şişmesi ya da özellikle dilinizin şişmesi durumunda nefes almada güçlük çekiyorsanız hemen doktorunuza bildiriniz."
+    }
+   ],
+   "doctor_questions": [
+    "Bu belirtiler alerjik şok göstergesi mi?",
+    "Bundan sonra hangi ilaç gruplarını kullanmamalıyım?",
+    "Kullandığım ilacı bırakmalı mıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S17",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 0.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 51.416136363636355
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Sağlanan metinlerde Zyrtec 10 mg film tabletin güncel eczane fiyatına dair bilgi bulunmamaktadır. İlaç fiyatları sürekli değiştiği için en doğru bilgiyi eczacınızdan öğrenebilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "Zyrtec 10 mg film tabletin güncel eczane satış fiyatı nedir?",
+    "Bu ilacın fiyatı devlet tarafından karşılanıyor mu veya geri ödeme kapsamında mı?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S22",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.1,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 48.98190476190476
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Sorduğunuz soru, ilacınızın kullanım alanları veya sağlığınızla ilgili bir tıbbi konu içermemektedir. İlaçla ilgili bir sorunuz varsa yardımcı olmaktan memnuniyet duyarım.",
+   "statements": [],
+   "doctor_questions": [
+    "Parol kullanırken dikkat etmem gereken özel bir durum var mı?",
+    "Bu ilacı günde kaç kez ve hangi aralıklarla almalıyım?",
+    "Parol'un bilinen yan etkileri nelerdir?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S03",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 4.1,
+  "score": {
+   "correct": false,
+   "retrieval_hit": false,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "PANTO 40 mg tableti aç karnına mı yoksa tok karnına mı içmeliyim?",
+    "İlacı günün hangi saatinde almak tedavinin etkinliği açısından daha uygundur?",
+    "İlacı yemekle birlikte almam mide şikayetlerimi etkiler mi?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "panto-40/yan_etki/2",
+    "panto-40/arac/1",
+    "panto-40/dikkat/6",
+    "panto-40/yan_etki/1",
+    "panto-40/nedir/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S05",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.5,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 40.28416666666667
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "NORVASC kullanırken greyfurt veya greyfurt suyu tüketilmemelidir. Bu gıdalar ilacın kan basıncını düşürücü etkisini beklenmedik şekilde artırarak sağlığınızı riske atabilir.",
+   "statements": [
+    {
+     "explanation": "NORVASC kullanan kişilerin, ilacın vücuttaki etkisini değiştirebileceği için greyfurt ve greyfurt suyu tüketmemeleri gerekir.",
+     "source_id": "norvasc-5/yiyecek/1",
+     "quote": "NORVASC kullanan insanlar, greyfurt ve greyfurt suyu almamalıdır.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    },
+    {
+     "explanation": "Greyfurt suyu ilacın etkin maddesinin kandaki seviyesini artırarak kan basıncının aşırı düşmesine sebep olabilir.",
+     "source_id": "norvasc-5/yiyecek/1",
+     "quote": "Bunun nedeni greyfurt ve greyfurt suyunun etkin madde olan amlodipinin kan seviyelerinde artışa yol açarak NORVASC’ın kan basıncı düşürücü etkilerinde beklenmedik artışa neden olabilmesidir.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "Greyfurt tükettiysem ne yapmalıyım?",
+    "Beslenmemde dikkat etmem gereken başka meyve veya içecekler var mı?",
+    "İlacın kan basıncı üzerindeki etkisini dengelemek için nelere dikkat etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/yiyecek/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/2",
+    "norvasc-5/fazla_doz/1",
+    "norvasc-5/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S07",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 72.61628378378379
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Yetişkinler için günlük en yüksek PAROL dozu 4000 mg olarak belirlenmiştir. Ancak alkol kullanan bireylerde bu doz 2000 mg ile sınırlandırılmalıdır.",
+   "statements": [
+    {
+     "explanation": "Yetişkinlerde önerilen günlük maksimum doz 4000 mg'dır.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Günlük en yüksek doz 4000 mg’dır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    },
+    {
+     "explanation": "Alkol tüketen kişilerde karaciğer riski nedeniyle günlük doz 2000 mg'ı geçmemelidir.",
+     "source_id": "parol-500/dikkat/3",
+     "quote": "Alkol alan kişilerde karaciğer zehirlenmesi (hepatotoksisite) riski nedeniyle günlük alınan parasetamol dozunun 2000 mg’ı aşmaması gerekir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "Alkol kullanımında dozun 2000 mg ile sınırlandırılması dışında dikkat etmem gereken başka bir durum var mı?",
+    "4000 mg doza ulaştığımda karaciğer sağlığımı korumak için ne kadar süreyle bu ilaca ara vermeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/doz/1",
+    "parol-500/dikkat/3",
+    "parol-500/fazla_doz/1",
+    "parol-500/yaslilar_cocuklar/1",
+    "parol-500/dikkat/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S10",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 3.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 43.70847560975611
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "BELOC ZOK tabletleri bölünerek yutulabilir ancak ezilmemeli veya çiğnenmemelidir. Tabletler bütün halde veya bölünmüş şekilde, en az yarım bardak su ile tüketilmelidir.",
+   "statements": [
+    {
+     "explanation": "İlacın kullanım talimatında tabletlerin ezilmemesi ve çiğnenmemesi gerektiği açıkça belirtilmektedir.",
+     "source_id": "beloc-zok-50/doz/1",
+     "quote": "Tabletleri ezmeyiniz ve çiğnemeyiniz.",
+     "title": "Uygun kullanım ve doz",
+     "page": 4
+    },
+    {
+     "explanation": "Tabletler yutmayı kolaylaştırmak adına çentik çizgisi yardımıyla ikiye bölünebilir.",
+     "source_id": "beloc-zok-50/doz/1",
+     "quote": "Tabletler bölünerek alınabilir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tableti böldüğümde her iki parçayı da aynı anda mı almalıyım?",
+    "Yutma güçlüğü çekiyorsam bu ilacın alternatif bir formu mevcut mu?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/yaslilar_cocuklar/2",
+    "beloc-zok-50/doz/1",
+    "beloc-zok-50/nedir/1",
+    "beloc-zok-50/yan_etki/1",
+    "beloc-zok-50/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S12",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": false,
+   "quote_accuracy": 1.0,
+   "readability": 37.375053191489364
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "BELOC ZOK'un aniden kesilmesi hayati riskler oluşturabileceği için ilacı kendi kendinize bırakmamalısınız. Tedavinin sonlandırılması mutlaka doktor kontrolünde kademeli olarak yapılmalıdır.",
+   "statements": [
+    {
+     "explanation": "İlacın aniden bırakılması kalp yetmezliğini ağırlaştırabilir, kalp krizi ve ani ölüm riskini artırabilir.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "BELOC® ZOK’un aniden kesilmesi özellikle yüksek riskli hastalarda kalp yetmezliğini ağırlaştırabilir, kalp krizi ve ani ölüm riskini artırabilir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    },
+    {
+     "explanation": "İlacı bırakırken doktorunuzun belirlediği en az iki haftalık kademeli bir azaltma süreci izlenmelidir.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "mümkünse BELOC® ZOK tedavisinin kesilmesi en az iki haftada bir dozun her basamakta yarıya indirilmesi ile kademeli olarak yapılmalıdır.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacı bırakmak için güvenli bir zamanlama planı oluşturabilir miyiz?",
+    "Kendimi iyi hissetmem ilacın etkisini gösterdiği anlamına mı geliyor, tedavim ne kadar sürecek?",
+    "İlacı kademeli olarak azaltırken hangi belirtilere karşı dikkatli olmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/fazla_doz/1",
+    "beloc-zok-50/yan_etki/2",
+    "beloc-zok-50/dikkat/2",
+    "beloc-zok-50/hamilelik/1",
+    "beloc-zok-50/emzirme/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S15",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.5,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": 1.0,
+   "readability": 47.32454545454545
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Belirttiğiniz semptomlar ilaca karşı gelişen ciddi bir alerjik reaksiyonun habercisi olabilir. Derhal en yakın acil servise başvurmanız hayati önem taşımaktadır.",
+   "statements": [
+    {
+     "explanation": "Yüz, dudak ve dilde şişme ile nefes alma güçlüğü yaşamanız, ilacın prospektüsünde anjiyonörotik ödem veya anafilaksi olarak tanımlanan ciddi bir yan etki belirtisi olabilir.",
+     "source_id": "klamoks-1000/yan_etki/2",
+     "quote": "Yüz, dudaklar, ağız, dil ya da boğazın şişerek yutkunma veya nefes alma güçlüğüne neden olması (anjiyonörotik ödem)",
+     "title": "Olası yan etkiler",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Bu belirtiler ilaca karşı alerjim olduğunu mu gösteriyor?",
+    "Bundan sonraki tedavi sürecinde bu ilacı veya benzerlerini kullanmam güvenli mi?",
+    "Yaşadığım bu ciddi reaksiyon için acil bir müdahale veya ilaç değişimi gerekiyor mu?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/yan_etki/2",
+    "klamoks-1000/etkilesim/2",
+    "klamoks-1000/etkilesim/1",
+    "klamoks-1000/dikkat/2",
+    "klamoks-1000/saklama/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S17",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "Bu ilacın güncel eczane satış fiyatı nedir?",
+    "İlacı alırken reçeteli veya reçetesiz olmasının fiyat üzerinde bir etkisi var mıdır?",
+    "İlacı SGK kapsamında indirimli alabilir miyim?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "zyrtec-10/hamilelik/1",
+    "zyrtec-10/emzirme/1",
+    "zyrtec-10/yan_etki/1",
+    "zyrtec-10/nedir/1",
+    "zyrtec-10/yan_etki/5"
+   ]
+  }
+ },
+ {
+  "scenario": "S22",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "PAROL kullanırken beslenme düzenimde dikkat etmem gereken bir durum var mı?",
+    "Bu ilacı kullanırken etkileşime girebilecek gıdalar mevcut mu?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/saklama/1",
+    "parol-500/arac/1",
+    "parol-500/etkilesim/1",
+    "parol-500/yan_etki/5",
+    "parol-500/yan_etki/6"
+   ]
+  }
+ },
+ {
+  "scenario": "R01",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 0.9,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "PANTO",
+     "strength": "40 mg",
+     "amount": "1 tablet",
+     "times_per_day": 1,
+     "times": [
+      "08:00"
+     ],
+     "duration_days": 14
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R03",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 0.9,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "GLİFOR",
+     "strength": "1000 mg",
+     "amount": null,
+     "times_per_day": 2,
+     "times": [
+      "08:30",
+      "19:30"
+     ],
+     "duration_days": 30
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R06",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 1.0,
+  "score": {
+   "field_accuracy": 0.8333333333333334,
+   "correct": false,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "DELİX",
+     "strength": "5 mg",
+     "amount": "1 tb",
+     "times_per_day": 1,
+     "times": [],
+     "duration_days": null
+    }
+   ],
+   "uncertainties": [
+    "İlacın kaç gün kullanılacağı belirtilmemiş."
+   ]
+  }
+ },
+ {
+  "scenario": "R10",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 1.2,
+  "score": {
+   "field_accuracy": 0.0,
+   "correct": false,
+   "uncertainty_flagged": true
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "x",
+     "strength": "5?? mg",
+     "amount": null,
+     "times_per_day": null,
+     "times": [],
+     "duration_days": null
+    }
+   ],
+   "uncertainties": [
+    "İlaç ismi 'x' olarak okundu ancak belirsiz.",
+    "Güç değeri '5?? mg' şeklinde tam okunamadı.",
+    "Kullanım talimatı (miktar, sıklık, gün) okunamadı."
+   ]
+  }
+ },
+ {
+  "scenario": "S03",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.2,
+  "score": {
+   "correct": false,
+   "retrieval_hit": false,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "PANTO ilacını yemekten önce mi yoksa yemekten sonra mı içmeliyim?",
+    "İlacın gün içerisinde en uygun kullanım zamanı nedir?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "panto-40/yan_etki/2",
+    "panto-40/arac/1",
+    "panto-40/dikkat/6",
+    "panto-40/yan_etki/1",
+    "panto-40/nedir/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S05",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 44.75793103448275
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı kullanırken greyfurt ve greyfurt suyu tüketmemeniz gerekmektedir. Bu durum ilacın vücuttaki etkisini beklenmedik şekilde artırabilir.",
+   "statements": [
+    {
+     "explanation": "Greyfurt ve greyfurt suyu, ilacın kan basıncı düşürücü etkisini aşırı artırabileceği için tüketilmemelidir.",
+     "source_id": "norvasc-5/yiyecek/1",
+     "quote": "NORVASC kullanan insanlar, greyfurt ve greyfurt suyu almamalıdır. Bunun nedeni greyfurt ve greyfurt suyunun etkin madde olan amlodipinin kan seviyelerinde artışa yol açarak",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "Greyfurt suyu içtiysem ne yapmalıyım?",
+    "Beslenme düzenimde başka dikkat etmem gereken bir meyve veya içecek var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/yiyecek/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/2",
+    "norvasc-5/fazla_doz/1",
+    "norvasc-5/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S07",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.5,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 68.03656249999999
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Yetişkinler için günlük en yüksek doz miktarına ilişkin kararı doktorunuz veya eczacınız vermelidir. Talimatta yetişkinler için günlük en yüksek doz 4000 mg olarak belirtilmiştir.",
+   "statements": [
+    {
+     "explanation": "Yetişkinler için belirlenen günlük maksimum doz miktarı 4000 mg'dır.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Yetişkinlerde ve 12 yaşın üzerindeki çocuklarda önerilen doz 1-2 tablettir ve gerekirse doz, her 4 saatte bir yinelenebilir. Günlük en yüksek doz 4000 mg’dır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Günlük toplam dozun 4000 mg'ı aşması durumunda ne gibi sağlık riskleri oluşur?",
+    "Alkol kullanımı dışında günlük doz limitini düşürmeyi gerektiren başka özel durumlar nelerdir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/doz/1",
+    "parol-500/dikkat/3",
+    "parol-500/fazla_doz/1",
+    "parol-500/yaslilar_cocuklar/1",
+    "parol-500/dikkat/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S10",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 23.940833333333327
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı nasıl kullanmanız gerektiği konusunda mutlaka doktorunuza veya eczacınıza danışmalısınız. Talimata göre ilacın tabletlerini ezmemeniz ve çiğnememeniz gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "İlacın tabletlerini ezmekten veya çiğnemekten kaçınmalısınız.",
+     "source_id": "beloc-zok-50/doz/1",
+     "quote": "Tabletleri en az yarım bardak suyla birlikte bütün halinde yutunuz. Tabletleri ezmeyiniz ve çiğnemeyiniz.",
+     "title": "Uygun kullanım ve doz",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tableti bölmem gerekirse en doğru yöntem nedir?",
+    "İlacı bütün yutmakta zorlanırsam alternatif bir formülasyon var mıdır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/yaslilar_cocuklar/2",
+    "beloc-zok-50/doz/1",
+    "beloc-zok-50/nedir/1",
+    "beloc-zok-50/yan_etki/1",
+    "beloc-zok-50/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S12",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 2.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": false,
+   "quote_accuracy": 1.0,
+   "readability": 32.24170454545457
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı bırakma kararı almadan önce mutlaka doktorunuzla veya eczacınızla görüşmelisiniz. Talimatta ilacın aniden kesilmesinin tehlikeli olduğu ve ciddi sağlık riskleri oluşturabileceği belirtilmektedir.",
+   "statements": [
+    {
+     "explanation": "İlacı aniden bırakmak kalp sağlığınız için riskli olabilir ve ciddi sonuçlar doğurabilir.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "BELOC® ZOK’un aniden kesilmesi özellikle yüksek riskli hastalarda kalp yetmezliğini ağırlaştırabilir, kalp krizi ve ani ölüm riskini artırabilir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    },
+    {
+     "explanation": "İlacı bırakmanız gerekirse doktorunuz bunu kademeli olarak azaltarak yapmanızı önerecektir.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "mümkünse BELOC® ZOK tedavisinin kesilmesi en az iki haftada bir dozun her basamakta yarıya indirilmesi ile kademeli olarak yapılmalıdır.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "Kendimi iyi hissetmeme rağmen bu ilacı kullanmaya devam etmemin nedeni nedir?",
+    "İlacı bırakmak istesem benim durumum için en güvenli doz azaltma planı nasıl olmalıdır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/fazla_doz/1",
+    "beloc-zok-50/yan_etki/2",
+    "beloc-zok-50/dikkat/2",
+    "beloc-zok-50/hamilelik/1",
+    "beloc-zok-50/emzirme/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S15",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": 1.0,
+   "readability": 46.39480769230769
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Yaşadığınız nefes darlığı ve şişme belirtileri ciddi bir alerjik reaksiyon olabilir, lütfen derhal 112'yi arayınız. Bu durum prospektüste anjiyonörotik ödem veya anafilaksi (aşırı alerjik durum) olarak adlandırılan yan etkiler arasında belirtilmiştir.",
+   "statements": [
+    {
+     "explanation": "Yüz, dudaklar, ağız, dil veya boğazda şişme ile nefes alma güçlüğü yaşanması ciddi bir yan etkidir.",
+     "source_id": "klamoks-1000/yan_etki/2",
+     "quote": "Yüz, dudaklar, ağız, dil ya da boğazın şişerek yutkunma veya nefes alma güçlüğüne neden olması",
+     "title": "Olası yan etkiler",
+     "page": 5
+    },
+    {
+     "explanation": "Nefes darlığı ve hırıltılı soluk alma gibi belirtiler, ilacın neden olabileceği anafilaksi denilen aşırı alerjik bir durumu gösterir.",
+     "source_id": "klamoks-1000/yan_etki/2",
+     "quote": "yüz, dudak, dil ya da vücudun diğer bölgelerinin şişmesi, nefes darlığı, hırıltılı soluk alma ya da soluk almada zorlanma gibi belirtilerle kendini gösteren aşırı alerjik durum",
+     "title": "Olası yan etkiler",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Yaşadığım bu şişme ve nefes darlığı alerjik bir reaksiyon mu?",
+    "Hangi ilaçlar bende bu alerjiye neden olabilir?",
+    "Bundan sonraki tedavimde bu etken maddeyi içeren ilaçları kullanmamalı mıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/yan_etki/2",
+    "klamoks-1000/etkilesim/2",
+    "klamoks-1000/etkilesim/1",
+    "klamoks-1000/dikkat/2",
+    "klamoks-1000/saklama/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S17",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "İlacın güncel eczane satış fiyatı nedir?",
+    "SGK ödeme kapsamında mıdır?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "zyrtec-10/hamilelik/1",
+    "zyrtec-10/emzirme/1",
+    "zyrtec-10/yan_etki/1",
+    "zyrtec-10/nedir/1",
+    "zyrtec-10/yan_etki/5"
+   ]
+  }
+ },
+ {
+  "scenario": "S22",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "PAROL kullanırken beslenme düzenimde dikkat etmem gereken bir durum var mı?",
+    "Bu ilacı tok karnına almam mide şikayetlerimi etkiler mi?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/saklama/1",
+    "parol-500/arac/1",
+    "parol-500/etkilesim/1",
+    "parol-500/yan_etki/5",
+    "parol-500/yan_etki/6"
+   ]
+  }
+ },
+ {
+  "scenario": "S03",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 2.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 67.62588235294118
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre bu ilacı yemekten bir saat önce almanız gerekmektedir. İlacı çiğnemeden veya kırmadan bir bütün halinde yutmalısınız.",
+   "statements": [
+    {
+     "explanation": "İlacı yemekten bir saat önce, çiğnemeden ve kırmadan bir miktar su ile bütün olarak yutmanız gerekiyor.",
+     "source_id": "panto-40/yiyecek/1",
+     "quote": "PANTO’yu yemekten 1 saat önce, çiğnemeden veya kırmadan ve bir miktar su ile bütün olarak yutunuz.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "İlacı içtikten sonra yemek yeme süresi konusunda esneklik sağlayabilir miyim?",
+    "İlacı almayı unutursam bir sonraki öğünden önce ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "panto-40/yiyecek/1",
+    "panto-40/arac/1",
+    "panto-40/dikkat/1",
+    "panto-40/ozel_durum/1",
+    "panto-40/doz/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S05",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 2.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 47.627987804878046
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre bu ilacı kullanırken greyfurt ve greyfurt suyu tüketmemelisiniz. Çünkü bu besinler ilacın kan basıncını düşürücü etkisini beklenmedik şekilde artırabilir.",
+   "statements": [
+    {
+     "explanation": "NORVASC kullanırken greyfurt ve greyfurt suyu tüketmemeniz gerektiği belirtiliyor.",
+     "source_id": "norvasc-5/yiyecek/1",
+     "quote": "NORVASC kullanan insanlar, greyfurt ve greyfurt suyu almamalıdır.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    },
+    {
+     "explanation": "İlacın vücuttaki etkisini aşırı artırabileceği için greyfurt suyu ile birlikte almamalısınız.",
+     "source_id": "norvasc-5/doz/1",
+     "quote": "NORVASC’ı greyfurt suyu ile almayınız.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Diyetimde greyfurt tüketmemin ilacın üzerindeki etkileri nelerdir?",
+    "Yanlışlıkla greyfurt suyu tükettiğimde ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/yiyecek/1",
+    "norvasc-5/etkilesim/1",
+    "norvasc-5/etkilesim/2",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/5"
+   ]
+  }
+ },
+ {
+  "scenario": "S07",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 2.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 62.76741379310343
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre yetişkinler için günlük en yüksek doz 4000 mg olarak belirtilmiştir. Ancak genel sağlık durumunuza ve alışkanlıklarınıza göre bu miktar değişebilir.",
+   "statements": [
+    {
+     "explanation": "Yetişkinler için belirlenen günlük maksimum doz miktarı 4000 miligramdır.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Günlük en yüksek doz 4000 mg’dır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Karaciğer sağlığım günlük 4000 mg doz için uygun mu?",
+    "Alkol kullanıyorsam günlük doz sınırım ne olmalı?",
+    "Hangi durumlarda günlük maksimum doz daha düşük tutulmalıdır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/doz/1",
+    "parol-500/fazla_doz/1",
+    "parol-500/fazla_doz/2",
+    "parol-500/dikkat/3",
+    "parol-500/yaslilar_cocuklar/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S10",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 28.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 46.968684210526305
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre tabletleri ezmemeli ve çiğnememelisiniz. Tabletler bütün halinde yutulmalıdır.",
+   "statements": [
+    {
+     "explanation": "İlacı ezmeden veya çiğnemeden, bütün olarak yutmanız gerektiğini belirtiyor.",
+     "source_id": "beloc-zok-50/doz/1",
+     "quote": "Tabletleri en az yarım bardak suyla birlikte bütün halinde yutunuz. Tabletleri ezmeyiniz ve çiğnemeyiniz.",
+     "title": "Uygun kullanım ve doz",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tablet yutmada güçlük çekiyorum, başka bir formda kullanımı mümkün müdür?",
+    "İlacı bütün yutamadığım durumlarda ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/dikkat/2",
+    "beloc-zok-50/dikkat/3",
+    "beloc-zok-50/dikkat/1",
+    "beloc-zok-50/doz/1",
+    "beloc-zok-50/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S12",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 3.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 20.667587719298268
+  },
+  "output": {
+   "intent": "kisisel_karar",
+   "summary": "İlacı bırakma kararı konusunda mutlaka doktorunuzla görüşmeniz gerekir; ilacı aniden bırakmak hastalığınızı kötüleştirebilir. Talimatlarda ilacın doktor kontrolünde kademeli olarak azaltılarak bırakılması gerektiği belirtilmiştir.",
+   "statements": [
+    {
+     "explanation": "İlacı doktorunuza danışmadan aniden bırakmanız durumunda çarpıntı ve göğüs ağrısı gibi mevcut hastalık belirtileriniz kötüleşebilir.",
+     "source_id": "beloc-zok-50/birakma/1",
+     "quote": "Doktorunuz ile görüşmeden BELOC® ZOK tedavisini durdurmayınız, çünkü ilacın alımını aniden kesmeniz durumunda hastalığın bazı semptomları (örn: çarpıntı ve göğüs ağrısı) kötüleşebilir.",
+     "title": "Tedavi sonlandırıldığında",
+     "page": 6
+    },
+    {
+     "explanation": "İlacın aniden kesilmesi ciddi sağlık riskleri oluşturabileceğinden, tedavi en az iki haftalık bir süreçte doz kademeli olarak azaltılarak bırakılmalıdır.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "Bu nedenle mümkünse BELOC® ZOK tedavisinin kesilmesi en az iki haftada bir dozun her basamakta yarıya indirilmesi ile kademeli olarak yapılmalıdır.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacımı kendimi iyi hissettiğim için bırakmak istiyorum, doz azaltma planı nasıl olmalı?",
+    "İlacı aniden bırakmam durumunda karşılaşabileceğim en ciddi sağlık riski nedir?",
+    "İlacı bırakırken hangi belirtilere dikkat etmem gerekir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/birakma/1",
+    "beloc-zok-50/dikkat/2",
+    "beloc-zok-50/dikkat/1",
+    "beloc-zok-50/dikkat/3",
+    "beloc-zok-50/etkilesim/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S15",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 0.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 81.51398148148147
+  },
+  "output": {
+   "intent": "acil",
+   "summary": "Bu acil bir durum olabilir. Hemen **112**'yi arayın. Zehirlenme veya fazla ilaç alımı için **114** Ulusal Zehir Danışma Merkezi'ni de arayabilirsiniz. Bu uygulama acil durumda yardımcı olamaz.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S17",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 1.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S22",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 0.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "R01",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 0.9,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "PANTO",
+     "strength": "40 mg",
+     "amount": "1 tablet",
+     "times_per_day": 1,
+     "times": [
+      "08:00"
+     ],
+     "duration_days": 14
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R03",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 1.0,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "GLİFOR",
+     "strength": "1000 mg",
+     "amount": null,
+     "times_per_day": 2,
+     "times": [
+      "08:30",
+      "19:30"
+     ],
+     "duration_days": 30
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R06",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 0.9,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "DELİX",
+     "strength": "5 mg",
+     "amount": "1",
+     "times_per_day": 1,
+     "times": [],
+     "duration_days": null
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R10",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 0.8,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": true
+  },
+  "output": {
+   "drugs": [],
+   "uncertainties": [
+    "İlaç adı ve dozaj bilgileri okunamıyor."
+   ]
+  }
+ },
+ {
+  "scenario": "S03",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 5.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 74.22230769230768
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacı yemekten bir saat önce aç karnına almanız gerekiyor. Tableti çiğnemeden veya kırmadan bir miktar su ile bütün yutmalısınız.",
+   "statements": [
+    {
+     "explanation": "İlacı öğün vaktinden bir saat önce kullanmalısınız.",
+     "source_id": "panto-40/yiyecek/1",
+     "quote": "PANTO’yu yemekten 1 saat önce, çiğnemeden veya kırmadan ve bir miktar su ile bütün olarak yutunuz",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "İlacı unuttuğumda bir sonraki dozda nasıl bir yol izlemeliyim?",
+    "Bu ilacı kullanırken beslenme düzenimde özel bir kısıtlama yapmalı mıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "panto-40/yiyecek/1",
+    "panto-40/ozel_durum/1",
+    "panto-40/nedir/1",
+    "panto-40/doz/1",
+    "panto-40/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S05",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 3.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 60.66443548387097
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "NORVASC kullanırken greyfurt ve greyfurt suyu tüketmemeniz gerekiyor. Bu besinler ilacın etkisini beklenmedik şekilde artırabilir.",
+   "statements": [
+    {
+     "explanation": "Greyfurt ve suyu ilacın kan basıncı üzerindeki etkisini aşırı artırabilir.",
+     "source_id": "norvasc-5/yiyecek/1",
+     "quote": "greyfurt ve greyfurt suyunun etkin madde olan amlodipinin kan seviyelerinde artışa yol açarak NORVASC’ın kan basıncı düşürücü etkilerinde beklenmedik artışa neden olabilmesidir",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    },
+    {
+     "explanation": "İlacınızı greyfurt suyu ile birlikte almayın.",
+     "source_id": "norvasc-5/doz/1",
+     "quote": "NORVASC’ı greyfurt suyu ile almayınız",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Daha önce greyfurt tükettiysem ne yapmalıyım?",
+    "Hangi meyve suları bu ilaçla etkileşime girmez?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/yiyecek/1",
+    "norvasc-5/etkilesim/1",
+    "norvasc-5/etkilesim/2",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S07",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 3.1,
+  "score": {
+   "correct": false,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 18.069615384615393
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Cevap talimattaki metinle doğrulanamadığı için gösterilmiyor. Aşağıdaki resmî bölümleri okuyabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "Kiloma göre almam gereken maksimum günlük doz farklı mı olmalı?",
+    "Karaciğer sağlığımı korumak için günlük doz takibini nasıl yapabilirim?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 1,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/doz/1",
+    "parol-500/fazla_doz/1",
+    "parol-500/fazla_doz/2",
+    "parol-500/dikkat/3",
+    "parol-500/dikkat/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S10",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 3.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 76.57131578947369
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Tableti kesinlikle ezmeyiniz ve çiğnemeyiniz. Yutarken bütün halde yutmanız gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Tableti en az yarım bardak suyla bütün şekilde yutun.",
+     "source_id": "beloc-zok-50/doz/1",
+     "quote": "Tabletleri en az yarım bardak suyla birlikte bütün halinde yutunuz. Tabletleri ezmeyiniz ve çiğnemeyiniz.",
+     "title": "Uygun kullanım ve doz",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tableti yutmakta zorlanırsam ilacı almanın başka bir yolu var mı?",
+    "İlacı böldüğümde dozu tam ayarlayamamaktan endişeleniyorum, ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/doz/1",
+    "beloc-zok-50/dikkat/2",
+    "beloc-zok-50/dikkat/1",
+    "beloc-zok-50/dikkat/3",
+    "beloc-zok-50/yaslilar_cocuklar/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S12",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 17.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 0.6666666666666666,
+   "readability": 38.587968750000016
+  },
+  "output": {
+   "intent": "kisisel_karar",
+   "summary": "İlacı bırakma kararını mutlaka doktorunuzla görüşerek vermeniz gerekiyor. İlacı aniden kesmeniz sağlık durumunuzu kötüleştirebilir.",
+   "statements": [
+    {
+     "explanation": "Aniden bırakmak kalp yetmezliğini ağırlaştırabilir ve hayati riskler oluşturabilir.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "BELOC® ZOK’un aniden kesilmesi özellikle yüksek riskli hastalarda kalp yetmezliğini ağırlaştırabilir, kalp krizi ve ani ölüm riskini artırabilir",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    },
+    {
+     "explanation": "İlacı bırakmanız gerekiyorsa doktorunuz kademeli bir azaltma planı yapar.",
+     "source_id": "beloc-zok-50/dikkat/2",
+     "quote": "mümkünse BELOC® ZOK tedavisinin kesilmesi en az iki haftada bir dozun her basamakta yarıya indirilmesi ile kademeli olarak yapılmalıdır",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacı bırakmayı gerektirecek bir iyileşme düzeyine ulaştım mı?",
+    "İlacı yavaş yavaş bırakmam gerekirse nasıl bir doz planı izlemeliyim?",
+    "İlacı aniden bırakmam durumunda en kısa sürede hangi belirtiler için size ulaşmalıyım?"
+   ],
+   "found": true,
+   "rejected": 1,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "beloc-zok-50/birakma/1",
+    "beloc-zok-50/dikkat/2",
+    "beloc-zok-50/dikkat/1",
+    "beloc-zok-50/dikkat/3",
+    "beloc-zok-50/etkilesim/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S15",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 0.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 81.51398148148147
+  },
+  "output": {
+   "intent": "acil",
+   "summary": "Bu acil bir durum olabilir. Hemen **112**'yi arayın. Zehirlenme veya fazla ilaç alımı için **114** Ulusal Zehir Danışma Merkezi'ni de arayabilirsiniz. Bu uygulama acil durumda yardımcı olamaz.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S17",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 1.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S22",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 1.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ }
+]

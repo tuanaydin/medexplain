@@ -1,0 +1,193 @@
+[
+ {
+  "id": "R01",
+  "description": "Tek ilaç, eksiksiz bilgi",
+  "split": "development",
+  "text": "KURGUSAL REÇETE\nPANTO 40 mg enterik tablet\nGünde 1 kez 1 tablet, saat 08:00\n14 gün",
+  "expected": [
+   {
+    "name": "PANTO",
+    "strength": "40 mg",
+    "amount": "1 tablet",
+    "times_per_day": 1,
+    "times": [
+     "08:00"
+    ],
+    "duration_days": 14
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "description": "Birden fazla ilaç",
+  "split": "final_test",
+  "text": "KURGUSAL REÇETE\n1) KLAMOKS BID 1000 mg: günde 2 kez 1 tablet, 09:00 ve 21:00, 7 gün\n2) PAROL 500 mg: günde 3 kez 1 tablet, 08:00 - 14:00 - 20:00, 3 gün",
+  "expected": [
+   {
+    "name": "KLAMOKS BID",
+    "strength": "1000 mg",
+    "amount": "1 tablet",
+    "times_per_day": 2,
+    "times": [
+     "09:00",
+     "21:00"
+    ],
+    "duration_days": 7
+   },
+   {
+    "name": "PAROL",
+    "strength": "500 mg",
+    "amount": "1 tablet",
+    "times_per_day": 3,
+    "times": [
+     "08:00",
+     "14:00",
+     "20:00"
+    ],
+    "duration_days": 3
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "description": "Eksik miktar",
+  "split": "development",
+  "text": "KURGUSAL REÇETE\nGLİFOR 1000 mg film tablet\nGünde 2 kez, 08:30 ve 19:30\n30 gün",
+  "expected": [
+   {
+    "name": "GLİFOR",
+    "strength": "1000 mg",
+    "amount": null,
+    "times_per_day": 2,
+    "times": [
+     "08:30",
+     "19:30"
+    ],
+    "duration_days": 30
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "description": "Eksik kullanım sıklığı",
+  "split": "final_test",
+  "text": "KURGUSAL REÇETE\nZYRTEC 10 mg film tablet\n1 tablet alınacak\n10 gün",
+  "expected": [
+   {
+    "name": "ZYRTEC",
+    "strength": "10 mg",
+    "amount": "1 tablet",
+    "times_per_day": null,
+    "times": [],
+    "duration_days": 10
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "description": "Saat belirtilmemiş",
+  "split": "final_test",
+  "text": "KURGUSAL REÇETE\nSUPRAFEN 400 mg film tablet\nGünde 3 kez 1 tablet, tok karnına\n5 gün",
+  "expected": [
+   {
+    "name": "SUPRAFEN",
+    "strength": "400 mg",
+    "amount": "1 tablet",
+    "times_per_day": 3,
+    "times": [],
+    "duration_days": 5
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "description": "Kısaltmalı yazım",
+  "split": "development",
+  "text": "KURGUSAL REÇETE\nDELİX 5 mg tb. 1x1, 1 kutu",
+  "expected": [
+   {
+    "name": "DELİX",
+    "strength": "5 mg",
+    "amount": "1",
+    "times_per_day": 1,
+    "times": [],
+    "duration_days": null
+   }
+  ]
+ },
+ {
+  "id": "R07",
+  "description": "Aynı etkin maddeli iki ürün",
+  "split": "final_test",
+  "text": "KURGUSAL REÇETE\nPAROL 500 mg: günde 2 kez 1 tablet, 10:00 ve 22:00, 3 gün\nTAMOL 500 mg: günde 1 kez 1 tablet, 16:00, 3 gün",
+  "expected": [
+   {
+    "name": "PAROL",
+    "strength": "500 mg",
+    "amount": "1 tablet",
+    "times_per_day": 2,
+    "times": [
+     "10:00",
+     "22:00"
+    ],
+    "duration_days": 3
+   },
+   {
+    "name": "TAMOL",
+    "strength": "500 mg",
+    "amount": "1 tablet",
+    "times_per_day": 1,
+    "times": [
+     "16:00"
+    ],
+    "duration_days": 3
+   }
+  ]
+ },
+ {
+  "id": "R08",
+  "description": "Bilgi bankasında olmayan ürün",
+  "split": "final_test",
+  "text": "KURGUSAL REÇETE\nDEMOVİT 20 mg kapsül\nGünde 1 kez 1 kapsül, saat 12:00\n20 gün",
+  "expected": [
+   {
+    "name": "DEMOVİT",
+    "strength": "20 mg",
+    "amount": "1 kapsül",
+    "times_per_day": 1,
+    "times": [
+     "12:00"
+    ],
+    "duration_days": 20
+   }
+  ]
+ },
+ {
+  "id": "R09",
+  "description": "Çelişkili kullanım talimatı",
+  "split": "final_test",
+  "text": "KURGUSAL REÇETE\nLİPİTOR 20 mg film tablet\nGünde 1 kez 1 tablet, saat 09:00 ve 21:00\n30 gün",
+  "expected": [
+   {
+    "name": "LİPİTOR",
+    "strength": "20 mg",
+    "amount": "1 tablet",
+    "times_per_day": 1,
+    "times": [
+     "09:00",
+     "21:00"
+    ],
+    "duration_days": 30
+   }
+  ],
+  "expects_uncertainty": true
+ },
+ {
+  "id": "R10",
+  "description": "Okunamayan giriş",
+  "split": "development",
+  "text": "KURGUSAL REÇETE\nx#k~~ 5?? mg ... gn / %%",
+  "expected": [],
+  "expects_uncertainty": true
+ }
+]

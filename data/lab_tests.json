@@ -1,0 +1,132 @@
+[
+ {
+  "id": "ferritin",
+  "name": "Ferritin",
+  "description": "Kandaki ferritin düzeyini ölçer. Ferritin, vücudun demir depolayan proteinidir.",
+  "note": "Bazı ilaçlar ferritin düzeyini düşürebilir veya yükseltebilir.",
+  "url": "https://medlineplus.gov/lab-tests/ferritin-blood-test/",
+  "example": {
+   "value": "9",
+   "low": "15",
+   "high": "150",
+   "unit": "ng/mL"
+  }
+ },
+ {
+  "id": "hemoglobin",
+  "name": "Hemoglobin (HGB)",
+  "description": "Kandaki hemoglobin düzeyini ölçer. Hemoglobin, oksijen taşıyan, demir içeren bir proteindir.",
+  "note": "Beslenme, fiziksel etkinlik, bazı ilaçlar, susuz kalma ve sigara sonucu etkileyebilir. Test, düzeyin neden farklı olduğunu göstermez.",
+  "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/",
+  "example": {
+   "value": "13,2",
+   "low": "12",
+   "high": "16",
+   "unit": "g/dL"
+  }
+ },
+ {
+  "id": "tsh",
+  "name": "TSH",
+  "description": "Kandaki TSH hormonunu ölçer. Beynin altındaki hipofiz bezinin ürettiği bu hormon, tiroide ne kadar hormon üretmesi gerektiğini bildirir.",
+  "note": "Bazı ilaçlar, gebeliğin ilk üç ayı ve tiroidle ilgisi olmayan ağır hastalıklar sonucu etkileyebilir. İlacınızı doktorunuz söylemeden bırakmayın.",
+  "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/",
+  "example": {
+   "value": "2,1",
+   "low": "0,4",
+   "high": "4,2",
+   "unit": "mIU/L"
+  }
+ },
+ {
+  "id": "alt",
+  "name": "ALT",
+  "description": "Kandaki ALT miktarını ölçer. ALT, en çok karaciğerde bulunan bir enzimdir.",
+  "note": "Yaş, cinsiyet, kilo, yoğun egzersiz, bazı ilaçlar ve takviyeler sonucu etkileyebilir.",
+  "url": "https://medlineplus.gov/lab-tests/alt-blood-test/",
+  "example": {
+   "value": "52",
+   "low": "",
+   "high": "41",
+   "unit": "U/L"
+  }
+ },
+ {
+  "id": "creatinine",
+  "name": "Kreatinin",
+  "description": "Kandaki kreatinin düzeyini ölçer. Böbreklerle ilgili değerlendirmede kullanılan testlerden biridir.",
+  "note": "Yüksek sonuç her zaman böbrek sorunu olduğu anlamına gelmez. Bazı ilaçlar ve takviyeler sonucu etkileyebilir.",
+  "url": "https://medlineplus.gov/lab-tests/creatinine-test/",
+  "example": {
+   "value": "0,8",
+   "low": "0,5",
+   "high": "0,9",
+   "unit": "mg/dL"
+  }
+ },
+ {
+  "id": "vitamin-d",
+  "name": "D vitamini (25-OH)",
+  "description": "Kandaki D vitamini düzeyini ölçer. D vitamini, kemik ve dişler için gereken kalsiyumun emilmesine yardım eder.",
+  "note": "Kullandığınız ilaç, vitamin ve takviyeler sonucu etkileyebilir.",
+  "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/",
+  "example": {
+   "value": "14",
+   "low": "20",
+   "high": "50",
+   "unit": "ng/mL"
+  }
+ },
+ {
+  "id": "vitamin-b12",
+  "name": "B12 vitamini",
+  "description": "Kandaki B12 vitamini düzeyini ölçer. B12, sinirlerin ve kan hücrelerinin sağlığı için gereklidir.",
+  "note": "Vücuttaki iltihap ve bazı ilaçlar sonucu etkileyebilir.",
+  "url": "https://medlineplus.gov/lab-tests/vitamin-b-test/",
+  "example": {
+   "value": "310",
+   "low": "200",
+   "high": "900",
+   "unit": "pg/mL"
+  }
+ },
+ {
+  "id": "crp",
+  "name": "CRP",
+  "description": "Kandaki C-reaktif protein düzeyini ölçer. Karaciğer bu proteini vücuttaki iltihaba (inflamasyon) karşı üretir.",
+  "note": "Sonuç, iltihabın nerede olduğunu veya nedenini göstermez. Bazı ilaçlar sonucu etkileyebilir.",
+  "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/",
+  "example": {
+   "value": "8",
+   "low": "",
+   "high": "5",
+   "unit": "mg/L"
+  }
+ },
+ {
+  "id": "total-cholesterol",
+  "name": "Total kolesterol",
+  "description": "Kandaki toplam kolesterol miktarını ölçer.",
+  "note": "Testten önce 9-12 saat aç kalmanız istenebilir.",
+  "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/",
+  "example": {
+   "value": "185",
+   "low": "",
+   "high": "200",
+   "unit": "mg/dL"
+  }
+ },
+ {
+  "id": "glucose",
+  "name": "Glukoz (kan şekeri)",
+  "description": "Kandaki glukoz miktarını ölçer. Glukoz, vücudun ana enerji kaynağıdır.",
+  "note": "Testten önce birkaç saat aç kalmanız istenebilir. Raporda açlık veya tokluk ölçümü olduğuna bakın.",
+  "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/",
+  "example": {
+   "value": "92",
+   "low": "70",
+   "high": "100",
+   "unit": "mg/dL"
+  }
+ }
+]

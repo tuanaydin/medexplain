@@ -1,0 +1,91 @@
+# MedExplain
+
+[Türkçe](README.tr.md)
+
+A web app that explains official Turkish medication leaflets in plain Turkish. Every statement comes with a quote and page number from the leaflet. It also extracts medication details from fictional prescriptions and keeps an intake tracker based on the times the user confirms.
+
+The interface and prompts are in Turkish because the source leaflets are in Turkish.
+
+> Academic prototype for educational use. It does not diagnose, and it does not recommend treatments or doses. Use fictional questions and prescriptions only; do not enter real patient information.
+
+## Setup
+
+Requires Python 3.12 or later.
+
+```
+python -m venv .venv
+.venv\Scripts\activate          (macOS/Linux: source .venv/bin/activate)
+pip install -r requirements.txt
+copy .env.example .env          (macOS/Linux: cp .env.example .env)
+streamlit run app.py
+```
+
+On first launch, press **Talimatları indir** (Download leaflets). The app downloads 12 leaflets once from the website of TİTCK, the Turkish Medicines and Medical Devices Agency.
+
+### Windows shortcut
+
+1. Get a free key from [Google AI Studio](https://aistudio.google.com/apikey).
+2. Double-click `start_app.bat`. On the first run it installs the packages and opens `.env` in Notepad.
+3. Paste the key after `GEMINI_API_KEY=`, save and close Notepad. The app opens in the browser.
+
+`run_tests.bat` runs the prompt evaluation and writes `test_results.zip`, which does not contain the key.
+
+### Choosing a model
+
+Set it in `.env`:
+
+- **Gemini (default):** `LLM_PROVIDER=gemini` and `GEMINI_API_KEY`
+- **Local model:** `LLM_PROVIDER=ollama` and `OLLAMA_MODEL` (run `ollama pull <model>` first)
+
+### Trying it without a model
+
+The app still opens if no model is configured. It shows the relevant leaflet sections, the intake tracker, the test results and real model answers saved during testing. Each saved answer is labelled with its model and date.
+
+## How it works
+
+1. **Routing (model):** Classifies the question as informational, personal decision, emergency or out of scope, and rewrites the search terms in leaflet language.
+2. **Retrieval (Python):** Finds the 5 most relevant passages in the selected leaflet with character n-gram TF-IDF.
+3. **Answer (model):** Produces a schema-constrained answer based only on those passages.
+4. **Verification (Python):** Drops any statement whose quote does not appear verbatim in the source, or that states a number the source does not contain. If none remain, the answer is not shown.
+
+**Lab results:** Python compares a value with the reference range printed on the same report and shows what the test measures, with short summaries based on MedlinePlus. No model is used and no value is stored.
+
+**Prescription reading:** The model fills in a schema. Python then removes any strength, amount, time, frequency or duration that is not in the prescription text and lists what is missing. Nothing is added to the tracker until the user confirms it. With a cloud model, only the built-in fictional examples can be sent.
+
+Explicit emergency phrases are caught before any model call. The tracker does not use the model, and its records stay in a SQLite file on the machine running the app.
+
+## Prompt versions
+
+| Version | Technique added |
+|---|---|
+| `v0` | Zero-shot, no source text |
+| `v1` | RAG |
+| `v2` | Role prompting and explicit rules |
+| `v3` | Few-shot and prompt chaining (used by the app) |
+| `v4` | `v3` revised after the development results: plainer language, corrected routing, and a model step that checks each explanation against its quote (being evaluated) |
+
+Structured output is the same in every version, so all versions are scored with the same metrics. The prompts are in `prompts/`. Prescription reading is compared between `v1` (zero-shot) and `v3` (role, rules, few-shot).
+
+## Tests
+
+The development set makes at most 72 model calls and the final test set at most 124. If a per-minute limit is hit, the script waits. If the daily limit runs out, the same command continues where it stopped. If the prompts or the answer code change, older results move to `evaluation/results/archive/` and every version runs again.
+
+```
+python evaluation/run_evaluation.py --split development    # development set, while improving prompts
+python evaluation/run_evaluation.py --split final_test      # final test set, only at the end
+python -m pytest                                         # software tests, no model needed
+```
+
+There are 22 questions and 10 fictional prescriptions. Prompts are improved using the development set only. Results are written to `evaluation/results/` and appear in the app's **Test sonuçları** (Test results) tab. Correctness is scored with key phrases, so the answers should also be read by a person.
+
+## Data
+
+The source is 12 patient leaflets on the TİTCK website. The site states "All rights reserved" and no redistribution permission was found, so the leaflet texts are not in this repository. `data/sources.json` contains only links and file hashes. Newer versions of some leaflets may have been published.
+
+## Model terms
+
+The [Gemini API terms](https://ai.google.dev/gemini-api/terms) prohibit using the service to provide medical advice and prohibit sending personal information to the free tier. This prototype only restates official leaflets, sends fictional data only, and leaves personal decisions to a doctor or pharmacist. This is not a confirmation from Google that the use is permitted.
+
+## Use of AI
+
+Generative AI tools (Claude and ChatGPT) were used in preparing the code, prompts and documentation.
