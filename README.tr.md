@@ -1,4 +1,10 @@
-# MedExplain
+# MedExplain Prompt Engineering Dönem Projesi
+ 
+Öğrenci Ad Soyad: Tuana AYDIN
+Öğrenci Numarası: 1316200027
+
+İstanbul Üniversitesi-Cerrahpaşa
+Bilgisayar Mühendisliği
 
 [English](README.md)
 

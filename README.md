@@ -1,4 +1,11 @@
-# MedExplain
+# MedExplain Prompt Engineering Term Project
+
+Student Name Surname: Tuana AYDIN
+Student Number: 1316200027
+
+Istanbul University-Cerrahpasa
+Computer Engineering 
+
 
 [Türkçe](README.tr.md)
 
