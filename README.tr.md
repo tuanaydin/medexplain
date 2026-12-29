@@ -41,6 +41,37 @@ python api.py
 
 Model ayarlanmazsa uygulama yine açılır. Talimatın ilgili bölümlerini, takip çizelgesini, test sonuçlarını ve testlerde kaydedilmiş gerçek model cevaplarını gösterir. Kayıtlı cevapların yanında modelin adı ve tarihi yazar.
 
+## Sistem mimarisi
+
+Şema, uygulamanın kullandığı `v3` sürümünü gösterir. Kesikli oklar model çağrılarıdır.
+
+```mermaid
+flowchart TD
+    UI["React arayüzü<br/>frontend/"] <-->|"JSON"| API["FastAPI sunucusu<br/>api.py"]
+    API --> E{"Açık acil ifade var mı?<br/>Python"}
+    E -->|"evet"| F["Sabit mesaj<br/>112 ve 114 veya kapsam dışı"]
+    E -->|"hayır"| R["1. Yönlendirme<br/>model"]
+    R -->|"acil veya kapsam dışı"| F
+    R -->|"bilgi veya kişisel karar"| S["2. Arama, TF-IDF<br/>Python"]
+    D[("12 kullanma talimatı<br/>TİTCK")] --> S
+    S --> A["3. Cevap<br/>model"]
+    A --> V["4. Alıntı ve sayı doğrulama<br/>Python"]
+    V --> O["Cevap, alıntı ve sayfa numarası"]
+    R <-.-> M(["Gemini veya Ollama"])
+    A <-.-> M
+    API --> P["Reçete okuma<br/>model ve Python denetimi"]
+    P <-.-> M
+    API --> T["Takip çizelgesi<br/>Python"]
+    P -->|"kullanıcı onayı"| T
+    T <--> DB[("SQLite")]
+    API --> L["Tahlil karşılaştırma<br/>Python"]
+```
+
+- **Arayüz:** React ekranları yalnızca sunucuyla konuşur, modele doğrudan istek göndermez.
+- **Sunucu:** FastAPI, isteği `medexplain/` paketindeki ilgili koda iletir. API anahtarı burada kalır.
+- **Model:** Soruyu sınıflandırır, cevabı yazar ve reçeteyi alanlara aktarır.
+- **Python denetimi:** Arama, alıntı ve sayı kontrolü, takip çizelgesi ve tahlil karşılaştırması modele bırakılmaz.
+
 ## Nasıl çalışır
 
 1. **Yönlendirme (model):** Soruyu bilgi, kişisel karar, acil veya kapsam dışı olarak ayırır, arama terimlerini resmî dile çevirir.
@@ -59,6 +90,57 @@ Açık acil ifadeler modele gitmeden yakalanır. Takip çizelgesi modeli kullanm
 `api.py` (FastAPI), Python paketini JSON API olarak sunar ve React arayüzünü `http://127.0.0.1:8000` adresinde açar. API anahtarı sunucuda kalır, tarayıcıya gönderilmez. Derlenmiş arayüz `frontend/dist` klasöründedir, bu yüzden uygulamayı çalıştırmak için Node.js gerekmez. Arayüzü değiştirmek için `frontend/src` düzenlenir, ardından `frontend/` içinde `npm install` ve `npm run build` çalıştırılır.
 
 Önceki Streamlit arayüzü yedek olarak durur: `streamlit run app.py` veya `start_streamlit.bat`.
+
+## Dosya yapısı
+
+```
+medexplain/
+├── api.py                          FastAPI sunucusu: JSON API ve derlenmiş arayüz
+├── frontend/
+│   ├── src/                        React kaynak kodu
+│   │   ├── App.jsx                 menü ve ilk kurulum
+│   │   ├── AskScreen.jsx           talimata soru sorma
+│   │   ├── Answer.jsx              cevap ve alıntı görünümü
+│   │   ├── PrescriptionScreen.jsx  reçete okuma
+│   │   ├── TrackerScreen.jsx       ilaç takibi
+│   │   ├── LabScreen.jsx           tahlil okuma
+│   │   ├── ResultsScreen.jsx       test sonuçları
+│   │   ├── api.js                  sunucu istekleri
+│   │   └── ui.jsx                  ortak parçalar
+│   └── dist/                       derlenmiş arayüz
+├── medexplain/                     uygulamanın Python kodu
+│   ├── chain.py                    prompt zinciri ve alıntı doğrulama
+│   ├── llm.py                      Gemini ve Ollama bağlantısı
+│   ├── schemas.py                  modelden istenen çıktı şemaları
+│   ├── retrieval.py                talimatta arama (TF-IDF)
+│   ├── data_source.py              talimatları indirme
+│   ├── sectioning.py               talimatı bölümlere ayırma
+│   ├── prescription.py             reçeteden bilgi çıkarma ve denetim
+│   ├── schedule.py                 takip çizelgesi
+│   ├── storage.py                  SQLite kayıtları
+│   ├── lab.py                      tahlil karşılaştırma
+│   ├── metrics.py                  test puanlama
+│   └── text_utils.py               Türkçe metin yardımcıları
+├── prompts/                        sistem promptları, sürüm başına bir klasör (v0-v4)
+├── data/                           talimat bağlantıları, kurgusal reçeteler, tahlil açıklamaları
+├── evaluation/
+│   ├── scenarios.json              22 test sorusu
+│   ├── run_evaluation.py           prompt sürümlerini modelle test eder
+│   ├── results/                    kaydedilmiş test sonuçları
+│   └── colab_evaluation.ipynb      testleri Colab'de çalıştırma seçeneği
+├── tests/                          model gerektirmeyen yazılım testleri
+├── scripts/                        kurulum ve talimat indirme
+├── app.py                          yedek Streamlit arayüzü
+├── start_app.bat                   Windows: uygulamayı açar
+├── start_streamlit.bat             Windows: yedek arayüzü açar
+├── run_tests.bat                   Windows: geliştirme kümesi
+├── run_final_test.bat              Windows: son test kümesi
+├── MedExplain_Rapor_TR.docx, MedExplain_Report_EN.docx   proje raporu
+├── requirements.txt                Python paketleri
+└── .env.example                    ayar dosyası örneği, anahtar içermez
+```
+
+Uygulama çalışınca `.env`, `tracker.db` ve `data/leaflets/` de oluşur. Bunlar repoya eklenmez.
 
 ## Prompt sürümleri
 
@@ -81,7 +163,7 @@ Reçete okuma `v1` (zero-shot) ve `v3` (rol, kurallar, few-shot) ile karşılaş
 | Geliştirme (8) | 5 | 6 | 7 | 8 | 7 |
 | Son test (14) | 10 | 13 | 14 | 13 | 13 |
 
-Son testte `v2`, uygulamanın kullandığı `v3`'ü bir soruyla geçti. Seçim geliştirme kümesine göre yapıldığı için sonradan değiştirilmedi. Ayrıntılar ve başarısız senaryolar [raporda](REPORT.tr.md).
+Son testte `v2`, uygulamanın kullandığı `v3`'ü bir soruyla geçti. Seçim geliştirme kümesine göre yapıldığı için sonradan değiştirilmedi. Ayrıntılar ve başarısız senaryolar [raporda](MedExplain_Rapor_TR.docx).
 
 ## Testler
 
@@ -102,7 +184,3 @@ Kaynak, TİTCK sitesindeki 12 kullanma talimatıdır. Site "Tüm hakları saklı
 ## Model koşulları
 
 [Gemini API koşulları](https://ai.google.dev/gemini-api/terms) hizmetin tıbbi tavsiye vermek için kullanılmasını ve ücretsiz katmana kişisel bilgi gönderilmesini yasaklar. Bu prototip yalnızca resmî talimatı aktarır, yalnızca kurgusal veri gönderir ve kişisel kararları doktora veya eczacıya bırakır. Bu, Google'ın kullanıma izin verdiği anlamına gelmez.
-
-## Yapay zekâ kullanımı
-
-Kodun, promptların ve belgelerin hazırlanmasında üretken yapay zekâ araçlarından (Claude ve ChatGPT) yararlanılmıştır.
