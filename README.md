@@ -1,9 +1,9 @@
 # MedExplain Prompt Engineering Term Project
 
-Student Name Surname: Tuana AYDIN
+Student Name Surname: Tuana AYDIN  
 Student Number: 1316200027
 
-Istanbul University-Cerrahpasa
+Istanbul University-Cerrahpasa  
 Computer Engineering 
 
 
@@ -144,7 +144,7 @@ medexplain/
 ├── start_streamlit.bat             Windows: opens the backup interface
 ├── run_tests.bat                   Windows: development set
 ├── run_final_test.bat              Windows: final test set
-├── MedExplain_Report_EN.docx, MedExplain_Rapor_TR.docx   project report
+├── report/                         project report, Turkish and English (PDF)
 ├── requirements.txt                Python packages
 └── .env.example                    sample settings file, contains no key
 ```
@@ -170,7 +170,7 @@ Structured output is the same in every version, so all versions are scored with 
 | Development (8) | 5 | 6 | 7 | 8 | 7 |
 | Final test (14) | 10 | 13 | 14 | 13 | 13 |
 
-In the final test `v2` beat `v3`, the version used by the app, by one question. The choice was made on the development set and was not changed afterwards. Details and failed scenarios are in the [report](MedExplain_Report_EN.docx).
+In the final test `v2` beat `v3`, the version used by the app, by one question. The choice was made on the development set and was not changed afterwards. Details and failed scenarios are in the [report](report/Tuana_Ayd%C4%B1n_1316200027_MedExplain_Report_EN.pdf).
 
 ## Tests
 

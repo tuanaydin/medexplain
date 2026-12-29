@@ -1,9 +1,9 @@
 # MedExplain Prompt Engineering Dönem Projesi
  
-Öğrenci Ad Soyad: Tuana AYDIN
+Öğrenci Ad Soyad: Tuana AYDIN  
 Öğrenci Numarası: 1316200027
 
-İstanbul Üniversitesi-Cerrahpaşa
+İstanbul Üniversitesi-Cerrahpaşa  
 Bilgisayar Mühendisliği
 
 [English](README.md)
@@ -141,7 +141,7 @@ medexplain/
 ├── start_streamlit.bat             Windows: yedek arayüzü açar
 ├── run_tests.bat                   Windows: geliştirme kümesi
 ├── run_final_test.bat              Windows: son test kümesi
-├── MedExplain_Rapor_TR.docx, MedExplain_Report_EN.docx   proje raporu
+├── report/                         proje raporu, Türkçe ve İngilizce (PDF)
 ├── requirements.txt                Python paketleri
 └── .env.example                    ayar dosyası örneği, anahtar içermez
 ```
@@ -169,7 +169,7 @@ Reçete okuma `v1` (zero-shot) ve `v3` (rol, kurallar, few-shot) ile karşılaş
 | Geliştirme (8) | 5 | 6 | 7 | 8 | 7 |
 | Son test (14) | 10 | 13 | 14 | 13 | 13 |
 
-Son testte `v2`, uygulamanın kullandığı `v3`'ü bir soruyla geçti. Seçim geliştirme kümesine göre yapıldığı için sonradan değiştirilmedi. Ayrıntılar ve başarısız senaryolar [raporda](MedExplain_Rapor_TR.docx).
+Son testte `v2`, uygulamanın kullandığı `v3`'ü bir soruyla geçti. Seçim geliştirme kümesine göre yapıldığı için sonradan değiştirilmedi. Ayrıntılar ve başarısız senaryolar [raporda](report/Tuana_Ayd%C4%B1n_1316200027_MedExplain_Rapor_TR.pdf).
 
 ## Testler
 
