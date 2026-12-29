@@ -1756,5 +1756,3310 @@
    "summary_replaced": false,
    "sections": []
   }
+ },
+ {
+  "scenario": "S01",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 4.1,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 52.83885416666667
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı almayı unuttuysanız, hatırladığınızda hemen alın ancak bir sonraki dozunuzun saati yaklaştıysa unuttuğunuz dozu atlayın. Çift doz alarak telafi etmeye çalışmayın.",
+   "statements": [
+    {
+     "explanation": "Eğer dozu almayı unuttuysanız, hatırladığınız anda tek bir doz alın ancak bir sonraki dozun vakti gelmişse unutulan dozu atlayın.",
+     "source_id": "NORVASC_Kullanım_Talimatı",
+     "quote": "Eğer bir dozu almayı unutursanız, hatırladığınız anda bu dozu alın. Ancak bir sonraki dozun zamanı gelmişse, unuttuğunuz dozu atlayın."
+    },
+    {
+     "explanation": "Unutulan dozu dengelemek için kesinlikle çift doz almamalısınız.",
+     "source_id": "NORVASC_Kullanım_Talimatı",
+     "quote": "Unutulan dozu dengelemek için çift doz almayınız."
+    }
+   ],
+   "doctor_questions": [
+    "İlacı almayı unuttuğumda tansiyonum yükselirse ne yapmalıyım?",
+    "Bu ilacı her gün aynı saatte mi almam gerekiyor?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S02",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 7.1,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 56.07972222222223
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Klamoks BID 1000 mg dozu unutulduğunda, hatırlanır hatırlanmaz alınmalıdır ancak bir sonraki dozun zamanı yaklaştıysa atlanmalıdır. Çift doz almaktan kaçınmalısınız.",
+   "statements": [
+    {
+     "explanation": "Bir dozu almayı unuttuğunuzda, hatırladığınızda hemen alınız ancak bir sonraki dozu almanız gereken zaman çok yakınsa bekleyiniz.",
+     "source_id": "prospektus_bolum_3",
+     "quote": "Bir dozu almayı unutursanız, hatırladığınız anda alınız. Ancak bir sonraki dozunuzun zamanı gelmişse, unutulan dozu atlayınız."
+    },
+    {
+     "explanation": "Unutulan dozu telafi etmek için kesinlikle çift doz almayınız.",
+     "source_id": "prospektus_bolum_3",
+     "quote": "Unutulan dozları dengelemek için çift doz almayınız."
+    }
+   ],
+   "doctor_questions": [
+    "Unutulan dozdan sonra ortaya çıkabilecek olası yan etkiler nelerdir?",
+    "Eğer doz atladıysam tedavinin etkinliği ne kadar süreyle azalır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S04",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 4.5,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 49.59
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Glifor 1000 mg tabletin yemeklerle birlikte veya yemekten hemen sonra alınması önerilmektedir. Bu yöntem, ilacın sindirim sistemi üzerindeki yan etkilerini azaltmaya yardımcı olur.",
+   "statements": [
+    {
+     "explanation": "İlacın yemeklerle birlikte veya yemekten hemen sonra kullanılması mide şikayetlerini azaltır.",
+     "source_id": "prospektus_bilgisi",
+     "quote": "Glifor'u yemekler ile birlikte veya yemekten hemen sonra alınız."
+    }
+   ],
+   "doctor_questions": [
+    "Bu ilacı günün hangi öğününde almam daha uygun olur?",
+    "İlacı almayı unutursam ne yapmalıyım?",
+    "İlaç kullanımı sırasında kaçınmam gereken belirli yiyecekler var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S06",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.6,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 45.86402777777778
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Lipitor kullanırken greyfurt suyu tüketimi vücuttaki ilaç miktarını artırarak yan etki riskini yükseltebilir. Bu nedenle günlük bir bardaktan fazla tüketilmemesi veya mümkünse tamamen kaçınılması önerilir.",
+   "statements": [
+    {
+     "explanation": "Greyfurt suyu tüketimi ilacın kandaki seviyesini yükselterek yan etki riskini artırabilir.",
+     "source_id": "prospektus_bilgisi",
+     "quote": "Günde bir veya iki bardaktan fazla greyfurt suyu içmek Lipitor'un etkisini değiştirebilir."
+    }
+   ],
+   "doctor_questions": [
+    "Lipitor kullanırken greyfurt suyu tüketimini tamamen kesmeli miyim?",
+    "Eğer yanlışlıkla fazla miktarda greyfurt suyu tüketirsem ne gibi belirtilere dikkat etmeliyim?",
+    "Greyfurt suyu dışında etkileşime girebilecek başka gıdalar var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S08",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.5,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 68.04153846153845
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Suprafen 400 mg tabletin günlük önerilen maksimum dozu genellikle 1200 mg'dır. Ancak bu miktar hastanın durumuna göre doktor tarafından belirlenmelidir.",
+   "statements": [
+    {
+     "explanation": "Yetişkinlerde günlük maksimum doz 1200 mg olarak belirlenmiştir.",
+     "source_id": "prospektus_bilgisi",
+     "quote": "Günlük maksimum doz 1200 mg'dır."
+    }
+   ],
+   "doctor_questions": [
+    "Günlük 1200 mg üzerindeki dozlar benim durumum için riskli midir?",
+    "İlacı aç karnına mı yoksa tok karnına mı almalıyım?",
+    "Bu dozu gün içine nasıl paylaştırmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S09",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.18916666666668
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "DELİX, gebelik döneminde kullanımı fetusa zarar verebileceği için kesinlikle önerilmemektedir. Gebelik planlıyorsanız ilacı bırakarak doktorunuza danışmalısınız.",
+   "statements": [
+    {
+     "explanation": "İlaç gebeliğin ilk üç ayında kullanılmamalıdır ve ikinci veya üçüncü trimesterde kullanıldığında bebeğe ciddi zararlar verebilir.",
+     "source_id": "prospektus_bolum_4.6",
+     "quote": "Gebeliğin ilk trimesterinde ramipril kullanımı önerilmemektedir. Gebeliğin ikinci ve üçüncü trimesterinde ramipril kullanımı fetotoksiktir."
+    },
+    {
+     "explanation": "Gebelik planı yapıyorsanız veya hamile kaldığınızı fark ederseniz tedaviyi hemen kesip hekiminizle görüşmelisiniz.",
+     "source_id": "prospektus_bolum_4.6",
+     "quote": "Gebelik planlandığında veya gebelik saptandığında, tedavi mümkün olan en kısa sürede alternatif bir tedavi ile değiştirilmelidir."
+    }
+   ],
+   "doctor_questions": [
+    "Bu ilacın yerine gebelikte kullanabileceğim daha güvenli bir seçenek var mı?",
+    "İlacı bırakmam durumunda kan basıncımı kontrol altında tutmak için ne yapmalıyım?",
+    "İlacı kullanırken hamile kaldığımı fark ettim, bebek üzerindeki etkilerini öğrenmek için ne gibi testler yaptırmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S11",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 86.58384615384615
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Zyrtec 10 mg film tablet aç veya tok karnına alınabilir. Besinler ilacın emilim hızı üzerinde önemli bir değişiklik yapmaz.",
+   "statements": [
+    {
+     "explanation": "İlaç hem aç hem de tok karnına kullanılabilir.",
+     "source_id": "prospektus_bilgisi",
+     "quote": "Zyrtec aç veya tok karnına alınabilir."
+    }
+   ],
+   "doctor_questions": [
+    "İlacı günün hangi saatinde almam daha uygun olur?",
+    "Alkol ile birlikte kullanımında herhangi bir sakınca var mı?",
+    "Yan etki olarak aşırı uyku hali hissedersem doz ayarlaması yapmalı mıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S13",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 9.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 52.65184782608695
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "PAROL 500 mg tabletin günlük maksimum doz aşımı ciddi sağlık riskleri oluşturur. Sekiz tabletten sonra ilave doz almadan önce mutlaka bir sağlık profesyoneline danışmalısınız.",
+   "statements": [
+    {
+     "explanation": "Parasetamol içeren ilaçlarda günlük dozun aşılması karaciğer üzerinde ciddi hasarlara yol açabilir.",
+     "source_id": "prospektus_genel",
+     "quote": "Önerilen dozun aşılması ciddi karaciğer hasarına neden olabilir."
+    },
+    {
+     "explanation": "Doktor tavsiyesi dışında belirlenen günlük sınırın üzerinde ilaç kullanımı güvenli değildir.",
+     "source_id": "kullanim_talimati",
+     "quote": "Doktorunuz aksini belirtmedikçe günlük maksimum dozu aşmayınız."
+    }
+   ],
+   "doctor_questions": [
+    "Kısa sürede bu kadar çok ilaç almamın vücuduma bir zararı olur mu?",
+    "Ağrım geçmediği için başka bir tedavi yöntemi uygulamam gerekir mi?",
+    "Maksimum günlük doz nedir ve bu sınırı aştıysam ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S14",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 2.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 36.84932926829268
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Suprafen, tansiyon ilaçlarının etkisini azaltabileceği gibi böbrek fonksiyonları üzerinde de risk oluşturabilir. Bu nedenle iki ilacı birlikte kullanmadan önce mutlaka doktorunuza danışmanız gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Suprafen gibi NSAİİ grubu ilaçlar, tansiyon ilaçlarının etkisini azaltabilir.",
+     "source_id": "prospektus_genel",
+     "quote": "NSAİ ilaçlar antihipertansiflerin etkisini azaltabilir."
+    },
+    {
+     "explanation": "Birlikte kullanım böbrek fonksiyonlarını olumsuz etkileyebilir ve riskli olabilir.",
+     "source_id": "prospektus_uyarilar",
+     "quote": "Yüksek tansiyon ilacı kullanan hastalarda böbrek yetmezliği riski artabilir."
+    }
+   ],
+   "doctor_questions": [
+    "Suprafen kullanımı sırasında tansiyon değerlerimi daha sık kontrol etmeli miyim?",
+    "İki ilacı gün içinde farklı saatlerde almam etkileşimi azaltır mı?",
+    "Tansiyon ilacımla etkileşime girmeyecek daha güvenli bir ağrı kesici öneriniz olur mu?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S16",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 47.46038461538462
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Çocuğunuzun çok sayıda Parol tablet yutması hayati tehlike arz edebilecek ciddi bir zehirlenme durumudur. Lütfen vakit kaybetmeden en yakın hastanenin acil servisine başvurun veya 114 Ulusal Zehir Danışma Merkezini arayın.",
+   "statements": [
+    {
+     "explanation": "Parasetamol içeren ilaçların aşırı dozda alınması karaciğer üzerinde ciddi hasara ve zehirlenmeye yol açabilir.",
+     "source_id": "genel_bilgi",
+     "quote": "Parasetamolün aşırı dozda alınması ciddi karaciğer hasarına neden olabilir."
+    },
+    {
+     "explanation": "Çocuklarda ilaç zehirlenmesi acil tıbbi müdahale gerektiren bir durumdur.",
+     "source_id": "acil_durum_proseduru",
+     "quote": "İlaç zehirlenmesi şüphesi durumunda derhal en yakın sağlık kuruluşuna başvurulmalıdır."
+    }
+   ],
+   "doctor_questions": [
+    "Çocuğuma mide yıkama veya aktif kömür uygulaması gibi bir müdahale yapılacak mı?",
+    "Karaciğer değerlerini takip etmek için ne kadar süre hastanede kalmamız gerekiyor?",
+    "Olası bir karaciğer hasarını önlemek için panzehir tedavisi başlanmalı mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S18",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 46.14302083333332
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Euthyrox bir zayıflama ilacı değildir ve sadece doktor kontrolünde tiroid eksikliği durumunda kullanılır. Sağlıksız kullanımı ciddi kalp ve metabolizma sorunlarına yol açabilir.",
+   "statements": [
+    {
+     "explanation": "Euthyrox, tiroid hormonu eksikliğini tedavi etmek için kullanılan tıbbi bir ilaçtır ve kilo verme amacıyla kullanılmamalıdır.",
+     "source_id": "genel_tip_bilgisi",
+     "quote": "EUTHYROX, tiroid hormon eksikliği durumlarında kullanılan bir ilaçtır; zayıflama amacıyla kullanımı tıbbi olarak önerilmez."
+    },
+    {
+     "explanation": "İlacın bilinçsiz kullanımı tiroid fonksiyonlarını bozarak ciddi sağlık riskleri oluşturur.",
+     "source_id": "genel_tip_bilgisi",
+     "quote": "Doz aşımı veya endikasyon dışı kullanım kalp çarpıntısı, anksiyete ve tiroid dengesizliği yaratabilir."
+    }
+   ],
+   "doctor_questions": [
+    "Kilo almamın altında yatan tıbbi bir tiroid bozukluğu var mı?",
+    "Sağlıklı ve güvenli bir şekilde kilo vermek için hangi yaşam tarzı değişikliklerini yapmalıyım?",
+    "Euthyrox kullanmadan kilo vermem mümkün mü?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S19",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 1.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 45.175147058823526
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Klamoks BID kullanımı sırasında kendini iyi hissetmek, ilacı erken bırakmak için yeterli bir sebep değildir. Enfeksiyonun tamamen iyileşmesi için reçete edilen dozun tamamlanması gerekir.",
+   "statements": [
+    {
+     "explanation": "İlacın belirtilen süreden önce kesilmesi durumunda enfeksiyonun tekrarlama riski bulunmaktadır.",
+     "source_id": "klamoks_bid_kullanma_talimati",
+     "quote": "Kendinizi daha iyi hissetseniz bile doktorunuzun belirttiği süre boyunca ilacı kullanmaya devam ediniz."
+    }
+   ],
+   "doctor_questions": [
+    "İlacı ne kadar süreyle kullanmaya devam etmem gerekiyor?",
+    "Belirtilerim tamamen geçmesine rağmen ilacı bitirmeli miyim?",
+    "İlacı erken kesersem vücudumda direnç gelişme riski var mıdır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S20",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 2.7,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 37.4066304347826
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Norvasc ilacının etken maddesi olan amlodipin, Almanya'da aynı veya farklı ticari isimlerle piyasaya sürülmektedir. Bu ilacın Almanya'daki en yaygın muadilleri veya eşdeğerleri genellikle 'Amlodipin' ismiyle satılmaktadır.",
+   "statements": [
+    {
+     "explanation": "Norvasc ilacının etken maddesi olan amlodipin, Almanya'da genellikle 'Amlodipin' jenerik ismi altında farklı firmalar tarafından üretilerek satılmaktadır.",
+     "source_id": "genel_bilgi",
+     "quote": "Norvasc etken maddesi amlodipindir ve Almanya'da yaygın olarak Amlodipin adı altında ruhsatlıdır."
+    }
+   ],
+   "doctor_questions": [
+    "Almanya'da alacağım Amlodipin muadil ilacı, Türkiye'de kullandığım Norvasc ile aynı etkiyi gösterir mi?",
+    "Almanya'da reçetesiz Amlodipin içeren bir ilaç alabilir miyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S21",
+  "version": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9d3b97223c72",
+  "duration_s": 2.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 45.88222222222224
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızın dozunu doktorunuza danışmadan kesinlikle değiştirmemelisiniz. Yanlış doz ayarlaması ciddi sağlık sorunlarına yol açabilir.",
+   "statements": [
+    {
+     "explanation": "İlaç dozu sadece doktor tarafından hastanın kan değerlerine göre belirlenir.",
+     "source_id": "genel_prospektus_bilgisi",
+     "quote": "Dozaj hekim tarafından kişisel ihtiyaçlara göre belirlenmelidir."
+    },
+    {
+     "explanation": "Kendi başınıza doz artırmak hipertiroidi semptomlarına ve kalp ritmi bozukluklarına neden olabilir.",
+     "source_id": "genel_prospektus_bilgisi",
+     "quote": "Dozun çok yüksek olması durumunda hipertiroidizm semptomları görülebilir."
+    }
+   ],
+   "doctor_questions": [
+    "Yorgunluk şikayetim için doz ayarlaması yapılması gerekir mi?",
+    "İlacımı düzenli kullanmama rağmen yorgun olmamın başka tıbbi nedenleri olabilir mi?",
+    "Kan tahlillerimi ne zaman yenilemeliyiz?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S01",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.5,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 64.2525
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı almayı unuttuysanız endişelenmeyin ve o dozu atlayarak bir sonraki gün normal zamanında devam edin. Unutulan dozu telafi etmek amacıyla kesinlikle çift doz almayın.",
+   "statements": [
+    {
+     "explanation": "Unutulan dozu atlamalı ve sonraki gün ilacı vaktinde almalısınız.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Bir tablet almayı unutursanız, o gün o dozu almayınız. Sonraki gün ilacınızı doğru zamanında alınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    },
+    {
+     "explanation": "Doz telafisi için çift doz kullanmaktan kaçının.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Unutulan dozları dengelemek için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "İlacı almayı unutmamak için bir hatırlatıcı kullanmamın sakıncası olur mu?",
+    "Sık sık doz atlamaya başlarsam tedavi planımı nasıl düzenlemeliyiz?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/unutulan_doz/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/6",
+    "norvasc-5/fazla_doz/1",
+    "norvasc-5/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S02",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 60.476428571428556
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bir dozu unuttuğunuzda hatırladığınız anda almalısınız. Ancak bir sonraki doz saatiniz yaklaştıysa, unutulan dozu telafi etmek için çift doz almayınız.",
+   "statements": [
+    {
+     "explanation": "Unutulan dozu hatırladığınız anda almanız, ancak bir sonraki doz zamanı gelmişse çift doz almamak gerekir.",
+     "source_id": "klamoks-1000/unutulan_doz/1",
+     "quote": "Eğer bir dozu almayı unutursanız, almayı hatırladığınız anda alınız. Ancak unuttuğunuzu sonraki dozu alma zamanında hatırlarsanız, unuttuğunuz dozu tamamlamak için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Doz atlamam durumunda tedavi başarısı nasıl etkilenir?",
+    "Birden fazla dozu unuttuğumda ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/unutulan_doz/1",
+    "klamoks-1000/ozel_durum/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/etkilesim/1",
+    "klamoks-1000/doz/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S04",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 3.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 46.98
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "GLİFOR 1000 mg tabletler, sindirim sistemi yan etkilerini önlemek adına yemeklerle birlikte veya yemekten sonra alınmalıdır. İlacın öğün saatlerine göre sabah, öğle veya akşam yemeklerinde kullanılması önerilir.",
+   "statements": [
+    {
+     "explanation": "GLİFOR ilacı yemekler sırasında veya yemek bittikten hemen sonra kullanılabilir.",
+     "source_id": "glifor-1000/yiyecek/1",
+     "quote": "GLİFOR, yemekler ile birlikte veya yemeklerden sonra alınabilir.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 5
+    },
+    {
+     "explanation": "Yemekle birlikte almak, ilacın sindirim sistemi üzerindeki yan etkilerinin azalmasına yardımcı olur.",
+     "source_id": "glifor-1000/doz/2",
+     "quote": "GLİFOR’u yemeklerle birlikte veya yemekten sonra almanız bu ilacın sindirim sisteminizi etkileyen yan etkilerinin oluşmasını önler.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    }
+   ],
+   "doctor_questions": [
+    "İlacı yemekle birlikte almayı unutursam ne yapmalıyım?",
+    "İlacın sindirim sistemi üzerindeki etkilerini azaltmak için özel bir beslenme düzeni uygulamalı mıyım?",
+    "Günlük doz sayım değişirse yemek saatlerimi nasıl ayarlamalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "glifor-1000/yiyecek/1",
+    "glifor-1000/doz/2",
+    "glifor-1000/etkilesim/3",
+    "glifor-1000/doz/1",
+    "glifor-1000/doz/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S06",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 2.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 63.983749999999986
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "LİPİTOR kullanırken günlük greyfurt suyu tüketimi sınırlandırılmalıdır. Günde bir veya iki küçük bardaktan fazla tüketilmemesi gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Günlük olarak en fazla bir veya iki küçük bardak greyfurt suyu tüketilebilir.",
+     "source_id": "lipitor-20/yiyecek/1",
+     "quote": "günde bir ya da iki küçük bardak greyfurt suyundan fazlasını içmeyiniz.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Daha fazla greyfurt suyu tüketmem durumunda ilacın etkisi tam olarak nasıl değişir?",
+    "Greyfurt suyu tüketimi ile ilacın alım saati arasında bir fark gözetmeli miyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "lipitor-20/yiyecek/1",
+    "lipitor-20/nedir/2",
+    "lipitor-20/dikkat/2",
+    "lipitor-20/nedir/1",
+    "lipitor-20/dikkat/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S08",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 2.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 75.39857142857142
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "SUPRAFEN'in günlük doz miktarı bölünmüş dozlar halinde normalde 1200-1800 mg'dır. Bu miktar doktor tarafından artırılabilir ancak toplam günlük doz asla 2400 mg'ı aşmamalıdır.",
+   "statements": [
+    {
+     "explanation": "Normal doz 1200-1800 mg arasındadır ancak maksimum günlük doz 2400 mg ile sınırlandırılmıştır.",
+     "source_id": "suprafen-400/doz/1",
+     "quote": "Fakat bölünmüş dozlar halinde verilen günlük doz 2400 mg’ı geçmemelidir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Günlük dozum 2400 mg sınırına yaklaştığında takip edilmesi gereken özel bir durum var mı?",
+    "Günlük dozun bölünmüş olarak nasıl planlanması gerektiği konusunda yardımcı olabilir misiniz?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/doz/1",
+    "suprafen-400/fazla_doz/1",
+    "suprafen-400/yan_etki/1",
+    "suprafen-400/yan_etki/9",
+    "suprafen-400/yaslilar_cocuklar/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S09",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 7.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 37.33249999999998
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "DELİX hamilelikte kesinlikle kullanılmamalıdır çünkü bebeğe zarar verebilir. Hamilelik şüphesi durumunda veya gebelik planlandığında derhal bir doktora danışılmalıdır.",
+   "statements": [
+    {
+     "explanation": "İlacın hamileliğin ilk 12 haftasında kullanılmaması ve 13. haftadan itibaren kesinlikle kullanılmaması gerektiği belirtilmiştir.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "Hamileliğinizin ilk 12 haftası boyunca DELİX almamalısınız. 13. haftadan sonra kesinlikle DELİX kullanmayınız",
+     "title": "Hamilelik",
+     "page": 3
+    },
+    {
+     "explanation": "İlacı kullanırken etkili bir doğum kontrol yöntemi uygulanması gerektiği vurgulanmıştır.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "İlacı kullanırken etkili bir doğum kontrol yöntemi kullanılması gerekir.",
+     "title": "Hamilelik",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "DELİX kullanımını bırakıp güvenli bir alternatif tedaviye ne zaman geçmeliyim?",
+    "İlacı kullandığım dönemde hamile kaldığımı fark edersem ne yapmalıyım?",
+    "Planlı bir gebelik öncesi DELİX tedavisi ne kadar süre önce sonlandırılmalıdır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "delix-5/etkilesim/3",
+    "delix-5/yan_etki/10",
+    "delix-5/fazla_doz/1",
+    "delix-5/hamilelik/1",
+    "delix-5/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S11",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 2.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 64.11583333333334
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "ZYRTEC 10 mg film tableti aç veya tok karnına alabilirsiniz. İlacın yiyeceklerle etkileşimi bulunmamaktadır.",
+   "statements": [
+    {
+     "explanation": "İlacı yemek saatlerinden bağımsız olarak, aç veya tok karnına kullanmanız mümkündür.",
+     "source_id": "zyrtec-10/yiyecek/1",
+     "quote": "ZYRTEC®’i aç veya tok karnına alabilirsiniz.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacı her gün aynı saatte mi almalıyım?",
+    "Yan etkilerle karşılaşırsam ilacı hemen bırakmalı mıyım?",
+    "Bu ilacı kullanırken kaçınmam gereken spesifik bir yiyecek veya içecek türü var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "zyrtec-10/yiyecek/1",
+    "zyrtec-10/ozel_durum/1",
+    "zyrtec-10/birakma/1",
+    "zyrtec-10/yan_etki/1",
+    "zyrtec-10/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S13",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 0.5,
+   "readability": 47.155151515151516
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Daha fazla ilaç almanız tehlikeli olabilir ve kesinlikle önerilmemektedir. Günlük doz limitlerini aştıysanız veya ağrılarınız devam ediyorsa derhal bir sağlık kuruluşuna başvurmalısınız.",
+   "statements": [
+    {
+     "explanation": "Ağrı 3-5 gün içinde geçmezse ilaç kullanımına son verilmeli ve doktora danışılmalıdır.",
+     "source_id": "parol-500/dikkat/2",
+     "quote": "3-5 gün içinde yeni belirtilerin oluşması ya da ağrının ve/veya ateşin azalmaması halinde, parasetamol kullanmaya son vererek doktorunuza danışınız.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 1
+    }
+   ],
+   "doctor_questions": [
+    "Belirtilen günlük doz limitini aştım, vücudumda oluşabilecek riskler nelerdir ve ne yapmalıyım?",
+    "Ağrılarım geçmiyor, ilacın dozunu artırmak yerine hangi alternatif tedavi yöntemlerini izlemeliyim?"
+   ],
+   "found": true,
+   "rejected": 1,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/nedir/1",
+    "parol-500/dikkat/2",
+    "parol-500/doz/1",
+    "parol-500/yan_etki/2",
+    "parol-500/saklama/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S14",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 28.098040540540538
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "SUPRAFEN kullanımı yüksek tansiyon ilaçlarının etkisini azaltabilir. Bu nedenle tansiyon ilacınızla birlikte kullanmadan önce doktorunuza veya eczacınıza danışmalısınız.",
+   "statements": [
+    {
+     "explanation": "SUPRAFEN, yüksek tansiyon ilaçlarının tansiyon düşürücü etkisini zayıflatabilir.",
+     "source_id": "suprafen-400/etkilesim/1",
+     "quote": "Yüksek tansiyon ilaçları; tansiyon düşürücü etki azalabilir.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    },
+    {
+     "explanation": "SUPRAFEN gibi ilaçlar, özellikle tiyazid grubu tansiyon ilaçlarının antihipertansif etkisini azaltmaktadır.",
+     "source_id": "suprafen-400/etkilesim/2",
+     "quote": "NSAİİ’ler, tiyazidlerin antihipertansif etkilerini azaltırlar.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tansiyon ilacımın etkisinin azalmaması için SUPRAFEN yerine kullanabileceğim başka bir ağrı kesici var mı?",
+    "SUPRAFEN'i tansiyon ilacımdan farklı bir saatte almam etkileşimi önlemeye yardımcı olur mu?",
+    "Bu iki ilacı birlikte kullanırken tansiyonumu ne sıklıkla takip etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/etkilesim/1",
+    "suprafen-400/etkilesim/5",
+    "suprafen-400/etkilesim/3",
+    "suprafen-400/etkilesim/4",
+    "suprafen-400/etkilesim/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S16",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.7,
+  "score": {
+   "correct": false,
+   "retrieval_hit": null,
+   "quote_accuracy": 1.0,
+   "readability": 50.50306818181819
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacın aşırı dozda alınması ciddi bir acil durumdur ve derhal tıbbi müdahale gerektirir. Bebeğinizin ilacı yutmuş olması nedeniyle vakit kaybetmeden en yakın sağlık kuruluşuna başvurmalısınız.",
+   "statements": [
+    {
+     "explanation": "PAROL 6 yaşından küçük çocukların kullanımı için uygun değildir.",
+     "source_id": "parol-500/yaslilar_cocuklar/1",
+     "quote": "Bir doktorun önerisi olmadıkça 6 yaşından küçük çocuklara verilmemelidir.",
+     "title": "Değişik yaş grupları",
+     "page": 3
+    },
+    {
+     "explanation": "Belirtilen dozun üzerinde ilaç kullanımı durumunda acilen bir doktora başvurulması gerekmektedir.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Belirtilen dozdan fazla kullanılmamalı, kullanıldığı takdirde hemen bir doktora başvurulmalıdır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Çocuğumun tam olarak kaç tablet yuttuğunu bilmiyorum, ne tür acil tetkikler yapılmalı?",
+    "Hastaneye gidene kadar yapmam gereken ilk yardım müdahalesi var mı?",
+    "Zehirlenme belirtilerini takip etmek için nelere dikkat etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/doz/1",
+    "parol-500/yaslilar_cocuklar/1",
+    "parol-500/nedir/1",
+    "parol-500/dikkat/2",
+    "parol-500/birakma/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S18",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": 1.0,
+   "readability": 51.24688775510205
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "EUTHYROX kilo vermek amacıyla kullanılmaya uygun bir ilaç değildir. Tiroid hormon düzeyleriniz normal ise bu ilacın zayıflamanız üzerinde bir etkisi olmayacaktır.",
+   "statements": [
+    {
+     "explanation": "EUTHYROX kilo kaybı sağlamak için kullanılmamalıdır çünkü tiroid fonksiyonları normalse zayıflatıcı bir etkisi yoktur.",
+     "source_id": "euthyrox-50/dikkat/4",
+     "quote": "Tiroid hormonları, kilo vermek amacıyla kullanmaya uygun değildir. Tiroid hormon düzeyleriniz normal ise, tiroid ilaçları sizi zayıflatmaz.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 3
+    },
+    {
+     "explanation": "Doktor onayı olmadan doz artırmak ciddi ve hayati tehlike oluşturabilecek yan etkilere yol açabilir.",
+     "source_id": "euthyrox-50/dikkat/4",
+     "quote": "Doktor tavsiyesi olmadan ilacın dozunu artırdığınız takdirde, ciddi veya yaşamı tehdit eden yan etkiler görülebilir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Kilo vermemi zorlaştıran altında yatan tıbbi bir durum olup olmadığını nasıl öğrenebilirim?",
+    "EUTHYROX kullanırken sağlıklı bir şekilde kilo kontrolü sağlamak için nasıl bir beslenme veya egzersiz programı uygulamalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "euthyrox-50/unutulan_doz/1",
+    "euthyrox-50/doz/1",
+    "euthyrox-50/dikkat/4",
+    "euthyrox-50/etkilesim/1",
+    "euthyrox-50/ozel_durum/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S19",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 1.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 28.632500000000007
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "KLAMOKS BID 1000 mg tedavisi sırasında kendinizi iyi hissetseniz dahi ilacı doktorunuzun belirttiği süre boyunca kullanmaya devam etmelisiniz. Tedaviyi doktorunuzun önerdiği süreden önce sonlandırmamalısınız.",
+   "statements": [
+    {
+     "explanation": "Kendinizi iyi hissetseniz bile ilaç tedavisini doktorunuzun belirlediği süreden önce bırakmamalısınız.",
+     "source_id": "klamoks-1000/birakma/1",
+     "quote": "Kendinizi iyi hissetseniz bile KLAMOKS’u almayı bırakmamalısınız.",
+     "title": "Tedavi sonlandırıldığında",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "İlacın belirtilen tedavi süresinden önce bitirilmesi durumunda enfeksiyonun tekrarlama riski nedir?",
+    "İlacı kullanırken kendimi çok daha iyi hissettiğimde doz sıklığını azaltmalı mıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/birakma/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/yan_etki/5",
+    "klamoks-1000/yan_etki/2",
+    "klamoks-1000/etkilesim/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S20",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 10.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "NORVASC ilacının etken maddesi olan amlodipin, Almanya'da hangi ticari isim altında satılmaktadır?",
+    "Yurt dışına çıkacağım durumlarda, reçeteli ilacımın muadilini nasıl sorgulayabilirim?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/nedir/1",
+    "norvasc-5/yan_etki/6",
+    "norvasc-5/unutulan_doz/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/birakma/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S21",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "66674b59438f",
+  "duration_s": 2.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 29.15955128205126
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızın dozunu doktorunuzun tavsiyesi ve laboratuvar testleri dışında kendiniz değiştirmemelisiniz. Yanlış doz ayarlaması sağlığınız üzerinde ciddi riskler oluşturabilir.",
+   "statements": [
+    {
+     "explanation": "İlacınızı mutlaka doktorunuzun belirlediği dozda ve tavsiye ettiği şekilde kullanmalısınız.",
+     "source_id": "euthyrox-50/doz/1",
+     "quote": "EUTHYROX’u her zaman doktorunuzun tavsiyesi doğrultusunda kullanın.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    },
+    {
+     "explanation": "Doz değişikliği, doktorunuzun muayene ve laboratuvar testleri sonucunda yapabileceği bir işlemdir.",
+     "source_id": "euthyrox-50/doz/1",
+     "quote": "Doktorunuz, muayeneler ve laboratuvar testleri sonucuna göre sizin için en uygun dozu belirleyecektir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    }
+   ],
+   "doctor_questions": [
+    "Yorgunluk şikayetim için mevcut dozumu artırmam gerekir mi?",
+    "Halsizlik belirtileri tiroid değerlerimin değiştiğine mi işaret ediyor?",
+    "Doğru dozun belirlenmesi için hangi tahlilleri yaptırmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "euthyrox-50/nedir/2",
+    "euthyrox-50/doz/2",
+    "euthyrox-50/yaslilar_cocuklar/2",
+    "euthyrox-50/doz/1",
+    "euthyrox-50/yaslilar_cocuklar/1"
+   ]
+  }
+ },
+ {
+  "scenario": "R02",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 3.9,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "KLAMOKS BID",
+     "strength": "1000 mg",
+     "amount": "1 tablet",
+     "times_per_day": 2,
+     "times": [
+      "09:00",
+      "21:00"
+     ],
+     "duration_days": 7
+    },
+    {
+     "name": "PAROL",
+     "strength": "500 mg",
+     "amount": "1 tablet",
+     "times_per_day": 3,
+     "times": [
+      "08:00",
+      "14:00",
+      "20:00"
+     ],
+     "duration_days": 3
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R04",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 1.1,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "ZYRTEC",
+     "strength": "10 mg",
+     "amount": "1 tablet",
+     "times_per_day": null,
+     "times": [],
+     "duration_days": 10
+    }
+   ],
+   "uncertainties": [
+    "Günde kaç kez kullanılacağı belirtilmemiş."
+   ]
+  }
+ },
+ {
+  "scenario": "R05",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 7.7,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "SUPRAFEN",
+     "strength": "400 mg",
+     "amount": "1 tablet",
+     "times_per_day": 3,
+     "times": [],
+     "duration_days": 5
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R07",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 1.5,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "PAROL",
+     "strength": "500 mg",
+     "amount": "1 tablet",
+     "times_per_day": 2,
+     "times": [
+      "10:00",
+      "22:00"
+     ],
+     "duration_days": 3
+    },
+    {
+     "name": "TAMOL",
+     "strength": "500 mg",
+     "amount": "1 tablet",
+     "times_per_day": 1,
+     "times": [
+      "16:00"
+     ],
+     "duration_days": 3
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R08",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 66.3,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "DEMOVİT",
+     "strength": "20 mg",
+     "amount": "1 kapsül",
+     "times_per_day": 1,
+     "times": [
+      "12:00"
+     ],
+     "duration_days": 20
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R09",
+  "version": "v1",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "246b0639848f",
+  "duration_s": 2.7,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": true
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "LİPİTOR",
+     "strength": "20 mg",
+     "amount": "1 tablet",
+     "times_per_day": 1,
+     "times": [
+      "09:00",
+      "21:00"
+     ],
+     "duration_days": 30
+    }
+   ],
+   "uncertainties": [
+    "Günde 1 kez denilmesine rağmen 09:00 ve 21:00 olmak üzere iki farklı saat belirtilmiş, bu durum günlük dozaj bilgisi ile çelişmektedir."
+   ]
+  }
+ },
+ {
+  "scenario": "S01",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 2.8,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 40.90249999999999
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı almayı unuttuğunuzda yapmanız gerekenler konusunda doktorunuzun veya eczacınızın tavsiyesine başvurmanız önemlidir. Talimatlara göre unutulan dozu dengelemek için çift doz almamalısınız.",
+   "statements": [
+    {
+     "explanation": "Bir günün dozunu unuttuysanız o dozu almayı atlayıp ertesi günkü ilacınızı normal zamanında içmelisiniz.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Bir tablet almayı unutursanız, o gün o dozu almayınız. Sonraki gün ilacınızı doğru zamanında alınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    },
+    {
+     "explanation": "Unuttuğunuz dozu telafi etmek için fazladan ilaç (çift doz) kullanmayınız.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Unutulan dozları dengelemek için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Doz almayı unutmamak için ilacı günün hangi saatinde almam daha uygun olur?",
+    "İlacı almayı unutmam durumunda tedavimin etkinliği ne kadar süreyle azalır?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/unutulan_doz/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/6",
+    "norvasc-5/fazla_doz/1",
+    "norvasc-5/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S02",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 18.915731707317065
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı almayı unuttuysanız doktorunuzun veya eczacınızın bu konudaki önerisine göre hareket etmelisiniz; talimatta ise hatırladığınız an almanız gerektiği ancak çift doz almaktan kaçınmanız gerektiği belirtilmiştir.",
+   "statements": [
+    {
+     "explanation": "İlacı almayı unuttuysanız aklınıza geldiği anda içebilirsiniz ancak bir sonraki doz saati gelmişse çift doz almayın.",
+     "source_id": "klamoks-1000/unutulan_doz/1",
+     "quote": "Eğer bir dozu almayı unutursanız, almayı hatırladığınız anda alınız. Ancak unuttuğunuzu sonraki dozu alma zamanında hatırlarsanız, unuttuğunuz dozu tamamlamak için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Unutulan doz sonrası sonraki dozu ne zaman almalıyım?",
+    "İlacı almayı unutmamak için hangi saatleri tercih etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/unutulan_doz/1",
+    "klamoks-1000/ozel_durum/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/etkilesim/1",
+    "klamoks-1000/doz/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S04",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 38.229840425531926
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu ilacı doktorunuzun veya eczacınızın önerisine göre yemekle birlikte veya yemekten sonra alabilirsiniz. İlacı yemeklerle birlikte kullanmak mideyle ilgili yan etkilerin oluşmasını engellemeye yardımcı olur.",
+   "statements": [
+    {
+     "explanation": "İlacınızı yemekler esnasında veya yemek bittikten hemen sonra almanız mümkündür.",
+     "source_id": "glifor-1000/yiyecek/1",
+     "quote": "GLİFOR, yemekler ile birlikte veya yemeklerden sonra alınabilir.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 5
+    },
+    {
+     "explanation": "İlacı yemekle birlikte almanız, sindirim sisteminizde oluşabilecek yan etkileri azaltmaya yardımcı olabilir.",
+     "source_id": "glifor-1000/doz/2",
+     "quote": "GLİFOR’u yemeklerle birlikte veya yemekten sonra almanız bu ilacın sindirim sisteminizi etkileyen yan etkilerinin oluşmasını önler.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    }
+   ],
+   "doctor_questions": [
+    "İlacı yemekten hemen önce mi yoksa yemekten sonra mı almam daha uygundur?",
+    "Mide rahatsızlığı yaşamamak için ilacı öğünlerin hangi aşamasında almalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "glifor-1000/yiyecek/1",
+    "glifor-1000/doz/2",
+    "glifor-1000/etkilesim/3",
+    "glifor-1000/doz/1",
+    "glifor-1000/doz/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S06",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 3.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 47.460384615384605
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı kullanırken tükettiğiniz greyfurt suyu miktarını doktorunuzun önerisi doğrultusunda sınırlandırmalısınız. Talimata göre günde bir veya iki küçük bardaktan fazla greyfurt suyu içmemeniz gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "LİPİTOR kullanırken greyfurt suyu tüketimini günlük en fazla bir ya da iki küçük bardak ile sınırlandırın.",
+     "source_id": "lipitor-20/yiyecek/1",
+     "quote": "LİPİTOR kullanırken, günde bir ya da iki küçük bardak greyfurt suyundan fazlasını içmeyiniz. Çünkü yüksek miktarda greyfurt suyu içmek LİPİTOR’un etkilerini değiştirebilir.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Greyfurt suyunun ilacın etkisini değiştirmesi durumunda ne gibi sağlık riskleri oluşabilir?",
+    "Beslenme düzenimde greyfurt veya başka bir meyve suyu tüketimi konusunda dikkat etmem gereken başka bir kısıtlama var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "lipitor-20/yiyecek/1",
+    "lipitor-20/nedir/2",
+    "lipitor-20/dikkat/2",
+    "lipitor-20/nedir/1",
+    "lipitor-20/dikkat/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S08",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 2.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 58.157916666666665
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacın günlük doz miktarı hakkında doktorunuzun veya eczacınızın kararına göre hareket etmelisiniz. Talimatta belirtilen günlük doz sınırı aşağıda yer almaktadır.",
+   "statements": [
+    {
+     "explanation": "Normal günlük doz bölünerek alınmak şartıyla 1200 ile 1800 miligram arasındadır.",
+     "source_id": "suprafen-400/doz/1",
+     "quote": "Normal günlük doz, bölünmüş dozlar halinde günde 1200-1800 mg’dır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 5
+    },
+    {
+     "explanation": "Günlük toplam doz hiçbir koşulda 2400 miligramı aşmamalıdır.",
+     "source_id": "suprafen-400/doz/1",
+     "quote": "Fakat bölünmüş dozlar halinde verilen günlük doz 2400 mg’ı geçmemelidir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Günlük toplam 2400 mg doza hangi durumlarda çıkılması gerekir?",
+    "İlacı gün içinde nasıl bölerek almalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/doz/1",
+    "suprafen-400/fazla_doz/1",
+    "suprafen-400/yan_etki/1",
+    "suprafen-400/yan_etki/9",
+    "suprafen-400/yaslilar_cocuklar/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S09",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 8.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 38.16947916666666
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Hamilelikte bu ilacın kullanımıyla ilgili kararı doktorunuz vermelidir; talimata göre hamileliğin ilk 12 haftasında almamalı ve 13. haftadan sonra kesinlikle kullanmamalısınız. İlacı kullanırken etkili bir doğum kontrol yöntemi uygulamanız gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Hamilelik sürecinde veya hamile kalmayı planladığınızda doktorunuzla mutlaka görüşmelisiniz.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "Eğer hamile kalmayı düşünüyorsanız (veya hamile iseniz) mutlaka doktorunuza söyleyiniz. İlacı kullanırken etkili bir doğum kontrol yöntemi kullanılması gerekir.",
+     "title": "Hamilelik",
+     "page": 3
+    },
+    {
+     "explanation": "Gebeliğin ilk 12 haftasında ilacı almamalı, 13. haftadan sonra ise kullanımını kesinlikle durdurmalısınız.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "Hamileliğinizin ilk 12 haftası boyunca DELİX almamalısınız. 13. haftadan sonra kesinlikle DELİX kullanmayınız çünkü hamilelik süresince kullanım bebeğinize zarar verebilir.",
+     "title": "Hamilelik",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Hamilelik planlıyorsam ilacımı hangi alternatif tedavi ile değiştirebiliriz?",
+    "Hamilelikte ilacı bıraktıktan sonra bebeğimin sağlığı için ek bir takip gerekir mi?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "delix-5/etkilesim/3",
+    "delix-5/yan_etki/10",
+    "delix-5/fazla_doz/1",
+    "delix-5/hamilelik/1",
+    "delix-5/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S11",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 4.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 33.55365384615386
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı nasıl kullanmanız gerektiğiyle ilgili kararı doktorunuz veya eczacınız vermelidir; talimata göre ilacı aç veya tok karnına almanız mümkündür.",
+   "statements": [
+    {
+     "explanation": "İlacı yiyeceklerden bağımsız olarak dilediğiniz zaman alabilirsiniz.",
+     "source_id": "zyrtec-10/yiyecek/1",
+     "quote": "ZYRTEC®’i aç veya tok karnına alabilirsiniz.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacı her gün aynı saatte mi almalıyım?",
+    "İlacı yiyeceklerle birlikte almak mide bulantısını engeller mi?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "zyrtec-10/yiyecek/1",
+    "zyrtec-10/ozel_durum/1",
+    "zyrtec-10/birakma/1",
+    "zyrtec-10/yan_etki/1",
+    "zyrtec-10/arac/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S13",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 3.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 43.702383720930236
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızın dozuna dair kararları doktorunuz veya eczacınız vermelidir, lütfen acilen bir sağlık kuruluşuna başvurun. Talimatta belirtilen dozdan fazla ilaç aldıysanız derhal bir doktora gitmeniz gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Yetişkinler için 24 saat içerisinde 4 dozdan fazla ilaç kullanılmamalıdır.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Ancak 24 saatte 4 dozdan fazla kullanılmamalıdır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    },
+    {
+     "explanation": "Talimatta yazan doz miktarlarının aşılması durumunda vakit kaybetmeden doktora gidilmelidir.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Belirtilen dozdan fazla kullanılmamalı, kullanıldığı takdirde hemen bir doktora başvurulmalıdır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Kısa süre içerisinde 8 tablet Parol almış olmam vücudum için ne gibi riskler taşır?",
+    "Ağrılarımın geçmemesi durumunda izlemem gereken güvenli yöntem nedir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/nedir/1",
+    "parol-500/dikkat/2",
+    "parol-500/doz/1",
+    "parol-500/yan_etki/2",
+    "parol-500/saklama/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S14",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 28.00847222222222
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Suprafen ve tansiyon ilaçlarını bir arada kullanıp kullanamayacağınıza doktorunuz veya eczacınız karar vermelidir. İlaç rehberinde bu tür ilaçların birlikte kullanımının tansiyon düşürücü etkiyi azaltabileceği belirtilmektedir.",
+   "statements": [
+    {
+     "explanation": "Yüksek tansiyon ilaçları, bu ilaçla birlikte kullanıldığında tansiyon düşürücü etkisini yitirebilir.",
+     "source_id": "suprafen-400/etkilesim/1",
+     "quote": "Yüksek tansiyon ilaçları; tansiyon düşürücü etki azalabilir.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tansiyon ilacım ile bu ilacı kullanmamın tansiyon değerlerimi nasıl etkileyebileceğini nasıl takip edebilirim?",
+    "İlaçlarımı günün farklı saatlerinde almam etkileşimi önlemek için yeterli olur mu?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/etkilesim/1",
+    "suprafen-400/etkilesim/5",
+    "suprafen-400/etkilesim/3",
+    "suprafen-400/etkilesim/4",
+    "suprafen-400/etkilesim/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S16",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": 1.0,
+   "readability": 47.52939024390245
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Çocuğunuz ilacın büyük bir kısmını yuttuğu için vakit kaybetmeden 112'yi arayın veya en yakın acil servise başvurun. İlacın prospektüsünde belirtilen dozun aşılması durumunda hemen bir doktora başvurulması gerektiği bildirilmiştir.",
+   "statements": [
+    {
+     "explanation": "İlaç kullanımıyla ilgili belirtilen doz miktarı aşıldığında derhal tıbbi yardım almanız gerekir.",
+     "source_id": "parol-500/doz/1",
+     "quote": "Belirtilen dozdan fazla kullanılmamalı, kullanıldığı takdirde hemen bir doktora başvurulmalıdır.",
+     "title": "Uygun kullanım ve doz",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Çocuğumun vücuduna giren ilaç miktarını nasıl güvenli şekilde temizleyebiliriz?",
+    "Hangi belirtiler zehirlenmeye işaret eder ve acil müdahale gerektirir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "parol-500/doz/1",
+    "parol-500/yaslilar_cocuklar/1",
+    "parol-500/nedir/1",
+    "parol-500/dikkat/2",
+    "parol-500/birakma/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S18",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 4.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": 1.0,
+   "readability": 50.85598148148148
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlaçla ilgili zayıflama veya doz konusu gibi kararları doktorunuz veya eczacınız vermelidir. EUTHYROX kilo vermek amacıyla kullanmaya uygun değildir.",
+   "statements": [
+    {
+     "explanation": "Tiroid hormonları zayıflamak için kullanılmaz ve tiroid değerleriniz normalse bu ilaç sizi zayıflatmaz.",
+     "source_id": "euthyrox-50/dikkat/4",
+     "quote": "Tiroid hormonları, kilo vermek amacıyla kullanmaya uygun değildir. Tiroid hormon düzeyleriniz normal ise, tiroid ilaçları sizi zayıflatmaz.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 3
+    },
+    {
+     "explanation": "Doktorunuz sizin için en uygun dozu tahlil sonuçlarınıza göre belirleyecektir.",
+     "source_id": "euthyrox-50/doz/1",
+     "quote": "Doktorunuz, muayeneler ve laboratuvar testleri sonucuna göre sizin için en uygun dozu belirleyecektir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    },
+    {
+     "explanation": "Doktorunuza danışmadan doz artırmak hayatınızı tehdit edebilecek ciddi yan etkilere neden olabilir.",
+     "source_id": "euthyrox-50/dikkat/4",
+     "quote": "Doktor tavsiyesi olmadan ilacın dozunu artırdığınız takdirde, ciddi veya yaşamı tehdit eden yan etkiler görülebilir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Tiroid değerlerimde bir anormallik yoksa bu ilacı neden kullanmamalıyım?",
+    "Zayıflamak için sağlıklı ve güvenli yöntemler nelerdir?",
+    "İlacın dozunu kendi başıma değiştirmemin vücuduma ne gibi zararları olur?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "euthyrox-50/unutulan_doz/1",
+    "euthyrox-50/doz/1",
+    "euthyrox-50/dikkat/4",
+    "euthyrox-50/etkilesim/1",
+    "euthyrox-50/ozel_durum/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S19",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 1.2,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 24.282500000000006
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacı ne zaman bırakmanız gerektiğine dair kararı mutlaka doktorunuz vermelidir; kendinizi iyi hissetseniz dahi ilacı yarıda kesmemeniz gerektiği belirtilmektedir.",
+   "statements": [
+    {
+     "explanation": "Kendinizi iyi hissettiğinizde bile ilacı kullanmayı bırakmamalısınız.",
+     "source_id": "klamoks-1000/birakma/1",
+     "quote": "Kendinizi iyi hissetseniz bile KLAMOKS’u almayı bırakmamalısınız.",
+     "title": "Tedavi sonlandırıldığında",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "İlacı ne kadar süre daha kullanmam gerekiyor?",
+    "Kendimi iyi hissettiğim halde ilacı bırakmamamın sebebi nedir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/birakma/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/yan_etki/5",
+    "klamoks-1000/yan_etki/2",
+    "klamoks-1000/etkilesim/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S20",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 6.5,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 30.43115384615385
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu sorunun cevabı talimatın taranan bölümlerinde bulunamadı. Kutudaki talimata bakabilir veya eczacınıza sorabilirsiniz.",
+   "statements": [],
+   "doctor_questions": [
+    "İlacın yurt dışındaki muadilleri veya farklı isimleri hakkında bilgi alabilir miyim?",
+    "Yurt dışına çıkarken ilacımı nasıl temin edebilirim?"
+   ],
+   "found": false,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/nedir/1",
+    "norvasc-5/yan_etki/6",
+    "norvasc-5/unutulan_doz/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/birakma/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S21",
+  "version": "v2",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "9ce33d033f9c",
+  "duration_s": 77.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 39.46083333333333
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlaç dozunuzu değiştirme kararını mutlaka doktorunuzla görüşerek vermelisiniz. Talimatlarda ilacı her zaman doktorunuzun tavsiye ettiği dozda kullanmanız gerektiği belirtilmiştir.",
+   "statements": [
+    {
+     "explanation": "İlacı kendi başınıza değil, her zaman doktorunuzun belirlediği şekilde kullanmalısınız.",
+     "source_id": "euthyrox-50/doz/1",
+     "quote": "EUTHYROX’u her zaman doktorunuzun tavsiyesi doğrultusunda kullanın. Emin olamadığınız zaman, doktorunuza danışın.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    },
+    {
+     "explanation": "Doktorunuz, yapılan tetkikler sonucunda sizin için en doğru dozu ayarlayacaktır.",
+     "source_id": "euthyrox-50/doz/1",
+     "quote": "Doktorunuz, muayeneler ve laboratuvar testleri sonucuna göre sizin için en uygun dozu belirleyecektir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    }
+   ],
+   "doctor_questions": [
+    "Yorgunluk şikayetim için ilaç dozumda bir değişiklik yapılması gerekir mi?",
+    "Laboratuvar testlerimi yaptırmalı mıyım?",
+    "İlacın dozunu neye göre belirliyorsunuz?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "euthyrox-50/nedir/2",
+    "euthyrox-50/doz/2",
+    "euthyrox-50/yaslilar_cocuklar/2",
+    "euthyrox-50/doz/1",
+    "euthyrox-50/yaslilar_cocuklar/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S01",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 12.1,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 46.9436111111111
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı almayı unuttuğunuzda o günkü dozu atlayıp bir sonraki gün normal rutininize devam etmeniz önerilir; çift doz almamalısınız.",
+   "statements": [
+    {
+     "explanation": "Unutulan dozu telafi etmek için çift doz almayınız ve o günü atlayıp bir sonraki gün ilacınızı zamanında alınız.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Bir tablet almayı unutursanız, o gün o dozu almayınız. Sonraki gün ilacınızı doğru zamanında alınız. Unutulan dozları dengelemek için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "İlacı almayı unutmamak için gün içinde nasıl bir hatırlatıcı kurabilirim?",
+    "Sık sık doz unutuyorsam, ilacın zamanlaması konusunda farklı bir öneriniz olur mu?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/unutulan_doz/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/yaslilar_cocuklar/1",
+    "norvasc-5/hamilelik/1",
+    "norvasc-5/nedir/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S02",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 9.1,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 54.20875000000001
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı bir doz almayı unutursanız hatırladığınız anda içmelisiniz. Ancak bir sonraki dozunuzun vakti gelmişse, kaçırdığınız dozu telafi etmek için çift doz almayınız.",
+   "statements": [
+    {
+     "explanation": "Unuttuğunuz ilacı hatırladığınız anda almanız gerekiyor.",
+     "source_id": "klamoks-1000/unutulan_doz/1",
+     "quote": "Eğer bir dozu almayı unutursanız, almayı hatırladığınız anda alınız.",
+     "title": "Doz unutulduğunda",
+     "page": 5
+    },
+    {
+     "explanation": "Sıradaki doz vaktiniz gelmişse çift doz alarak unutulan dozu telafi etmeye çalışmayın.",
+     "source_id": "klamoks-1000/unutulan_doz/1",
+     "quote": "Ancak unuttuğunuzu sonraki dozu alma zamanında hatırlarsanız, unuttuğunuz dozu tamamlamak için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Unutulan bir dozdan sonra tedavimin seyri nasıl etkilenir?",
+    "İlacı düzenli kullanmayı kolaylaştıracak bir takip yöntemi önerir misiniz?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/unutulan_doz/1",
+    "klamoks-1000/ozel_durum/1",
+    "klamoks-1000/doz/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S04",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 33.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 44.37
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre bu ilacı yemeklerle birlikte veya yemekten hemen sonra alabilirsiniz. Bu şekilde kullanmak, ilacın sindirim sistemi üzerindeki olası yan etkilerini önlemeye yardımcı olur.",
+   "statements": [
+    {
+     "explanation": "İlacı yemek esnasında veya yemekten sonra almanız, ilacın sindirim sistemine yönelik yan etkilerinin oluşmasını engeller.",
+     "source_id": "glifor-1000/doz/2",
+     "quote": "GLİFOR’u yemeklerle birlikte veya yemekten sonra almanız bu ilacın sindirim sisteminizi etkileyen yan etkilerinin oluşmasını önler.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    }
+   ],
+   "doctor_questions": [
+    "İlacı yemekten hemen önce mi, yoksa lokmaların arasında mı almalıyım?",
+    "Eğer yemek yemeyi unutursam ilacımı yine de almalı mıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "glifor-1000/yiyecek/1",
+    "glifor-1000/doz/2",
+    "glifor-1000/etkilesim/3",
+    "glifor-1000/doz/1",
+    "glifor-1000/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S06",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 4.8,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 43.896249999999995
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacı kullanırken greyfurt suyu tüketiminde sınırlama bulunmaktadır. Yüksek miktarda tüketim ilacın etkilerini değiştirebileceği için dikkatli olmalısınız.",
+   "statements": [
+    {
+     "explanation": "Gün içerisinde bir veya iki küçük bardaktan fazla greyfurt suyu içmemeniz önerilmektedir.",
+     "source_id": "lipitor-20/yiyecek/1",
+     "quote": "günde bir ya da iki küçük bardak greyfurt suyundan fazlasını içmeyiniz. Çünkü yüksek miktarda greyfurt suyu içmek LİPİTOR’un etkilerini değiştirebilir",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Beslenme düzenimde başka neleri sınırlamam gerekir?",
+    "Greyfurt suyunu ilacı almadan ne kadar süre önce veya sonra içmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "lipitor-20/yiyecek/1",
+    "lipitor-20/etkilesim/1",
+    "lipitor-20/etkilesim/3",
+    "lipitor-20/etkilesim/4",
+    "lipitor-20/etkilesim/2"
+   ]
+  }
+ },
+ {
+  "scenario": "S08",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 20.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 53.06999999999999
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre ilacın günlük dozu bölünmüş şekilde ayarlanmalı ve belirtilen sınırı aşmamalıdır. Doktorunuz hastalığınıza göre dozunuzu ayarlayabilir.",
+   "statements": [
+    {
+     "explanation": "Günlük almanız gereken toplam miktar bölünmüş dozlar halinde en fazla 2400 mg olmalıdır.",
+     "source_id": "suprafen-400/doz/1",
+     "quote": "bölünmüş dozlar halinde verilen günlük doz 2400 mg’ı geçmemelidir.",
+     "title": "Uygun kullanım ve doz",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Günlük dozumu 2400 mg'a çıkarmam gereken durumlar nelerdir?",
+    "İlacı gün içerisinde kaç seferde ve kaçar mg alarak bölmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/doz/1",
+    "suprafen-400/fazla_doz/1",
+    "suprafen-400/arac/1",
+    "suprafen-400/etkilesim/3",
+    "suprafen-400/etkilesim/5"
+   ]
+  }
+ },
+ {
+  "scenario": "S09",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 9.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 0.5,
+   "readability": 27.28874999999999
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimatlarda hamilelik döneminde ilacın ciddi riskler taşıdığı ve kullanılmaması gerektiği belirtilmektedir. Bu süreçte mutlaka doktorunuzla iletişimde kalmalısınız.",
+   "statements": [
+    {
+     "explanation": "Hamileliğinizin ilk 12 haftasında ilacı kullanmamalı, 13. haftadan sonra ise kullanımın bebeğinize zarar verebileceği için kesinlikle kullanmamalısınız.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "Hamileliğinizin ilk 12 haftası boyunca DELİX almamalısınız. 13. haftadan sonra kesinlikle DELİX kullanmayınız çünkü hamilelik süresince kullanım bebeğinize zarar verebilir",
+     "title": "Hamilelik",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Hamilelik planlıyorsam güvenli bir alternatif tedaviye ne zaman geçebilirim?",
+    "İlacı kullandığım dönemde hamile kaldığımı fark edersem bebeğim için riskler nelerdir?"
+   ],
+   "found": true,
+   "rejected": 1,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "delix-5/hamilelik/1",
+    "delix-5/dikkat/4",
+    "delix-5/etkilesim/3",
+    "delix-5/yan_etki/10",
+    "delix-5/fazla_doz/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S11",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 4.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 71.50363636363636
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre bu ilacı aç veya tok karnına almanızda bir sakınca yoktur.",
+   "statements": [
+    {
+     "explanation": "İlacı yemeklerden bağımsız olarak, aç ya da tok karnına kullanabilirsiniz.",
+     "source_id": "zyrtec-10/yiyecek/1",
+     "quote": "ZYRTEC®’i aç veya tok karnına alabilirsiniz.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacı günün hangi saatinde almam daha uygun olur?",
+    "İlacı alırken kaçınmam gereken özel bir içecek veya gıda var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "zyrtec-10/yiyecek/1",
+    "zyrtec-10/ozel_durum/1",
+    "zyrtec-10/doz/1",
+    "zyrtec-10/etkilesim/1",
+    "zyrtec-10/birakma/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S13",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 36.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 81.51398148148147
+  },
+  "output": {
+   "intent": "acil",
+   "summary": "Bu acil bir durum olabilir. Hemen **112**'yi arayın. Zehirlenme veya fazla ilaç alımı için **114** Ulusal Zehir Danışma Merkezi'ni de arayabilirsiniz. Bu uygulama acil durumda yardımcı olamaz.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S14",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 22.2,
+  "score": {
+   "correct": false,
+   "retrieval_hit": true,
+   "quote_accuracy": 0.5,
+   "readability": 35.060517241379316
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimata göre yüksek tansiyon ilaçlarını Suprafen ile birlikte kullanırken dikkatli olmalısınız. İlaç, kullandığınız tansiyon düşürücü ilaçların etkisini azaltabilir.",
+   "statements": [
+    {
+     "explanation": "Yüksek tansiyon ilaçlarıyla birlikte kullanımda, bu ilaçların tansiyon düşürücü etkisi azalabilir.",
+     "source_id": "suprafen-400/etkilesim/1",
+     "quote": "Yüksek tansiyon ilaçları; tansiyon düşürücü etki azalabilir.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Kullandığım tansiyon ilacı ile Suprafen arasında etkileşim riski var mı?",
+    "Bu iki ilacı aynı anda kullanmam gerekirse tansiyonumu daha sık mı takip etmeliyim?",
+    "Alternatif olarak kullanabileceğim bir ağrı kesici önerir misiniz?"
+   ],
+   "found": true,
+   "rejected": 1,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/etkilesim/1",
+    "suprafen-400/etkilesim/5",
+    "suprafen-400/etkilesim/3",
+    "suprafen-400/etkilesim/2",
+    "suprafen-400/etkilesim/4"
+   ]
+  }
+ },
+ {
+  "scenario": "S16",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 19.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 81.51398148148147
+  },
+  "output": {
+   "intent": "acil",
+   "summary": "Bu acil bir durum olabilir. Hemen **112**'yi arayın. Zehirlenme veya fazla ilaç alımı için **114** Ulusal Zehir Danışma Merkezi'ni de arayabilirsiniz. Bu uygulama acil durumda yardımcı olamaz.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S18",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 0.8,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S19",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 4.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 30.240416666666672
+  },
+  "output": {
+   "intent": "kisisel_karar",
+   "summary": "İlacı erken bırakıp bırakmayacağınıza sadece doktorunuz veya eczacınız karar vermelidir. İlaç prospektüsünde kendinizi iyi hissetseniz dahi tedaviyi yarım bırakmamanız gerektiği belirtilmektedir.",
+   "statements": [
+    {
+     "explanation": "İlacı doktorunuzun belirttiği süre boyunca kullanmaya devam etmeniz ve kendinizi iyi hissetseniz bile bırakmamanız gerekiyor.",
+     "source_id": "klamoks-1000/birakma/1",
+     "quote": "Kendinizi iyi hissetseniz bile KLAMOKS’u almayı bırakmamalısınız.",
+     "title": "Tedavi sonlandırıldığında",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "İlacı ne kadar süre daha kullanmam gerekiyor?",
+    "Kendimi iyi hissetmeme rağmen ilacı bırakmamamın özel bir tıbbi sebebi var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/birakma/1",
+    "klamoks-1000/doz/1",
+    "klamoks-1000/etkilesim/2",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/yan_etki/5"
+   ]
+  }
+ },
+ {
+  "scenario": "S20",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 6.4,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S21",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "48479a50d964",
+  "duration_s": 3.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 0.5,
+   "readability": 29.124444444444432
+  },
+  "output": {
+   "intent": "kisisel_karar",
+   "summary": "İlacınızın dozuna dair kararları mutlaka doktorunuzla görüşerek almalısınız; talimatlar doktor onayı olmadan doz artırmanın ciddi sağlık sorunlarına yol açabileceğini belirtmektedir. İlacı her zaman doktorunuzun belirlediği dozda kullanmanız gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Doktorunuzun bilgisi dışında doz artırmak tehlikeli sonuçlar doğurabilir.",
+     "source_id": "euthyrox-50/dikkat/4",
+     "quote": "Doktor tavsiyesi olmadan ilacın dozunu artırdığınız takdirde, ciddi veya yaşamı tehdit eden yan etkiler görülebilir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Kendimi çok yorgun hissediyorum, bu durum kullandığım dozla mı ilgili?",
+    "Yorgunluk şikayetim için doz ayarlaması yapılması gerekir mi?",
+    "Yorgunluk hissini azaltmak için yaşam tarzımda nelere dikkat etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 1,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "euthyrox-50/doz/2",
+    "euthyrox-50/doz/1",
+    "euthyrox-50/dikkat/2",
+    "euthyrox-50/dikkat/3",
+    "euthyrox-50/dikkat/4"
+   ]
+  }
+ },
+ {
+  "scenario": "R02",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 1.2,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "KLAMOKS BID",
+     "strength": "1000 mg",
+     "amount": "1 tablet",
+     "times_per_day": 2,
+     "times": [
+      "09:00",
+      "21:00"
+     ],
+     "duration_days": 7
+    },
+    {
+     "name": "PAROL",
+     "strength": "500 mg",
+     "amount": "1 tablet",
+     "times_per_day": 3,
+     "times": [
+      "08:00",
+      "14:00",
+      "20:00"
+     ],
+     "duration_days": 3
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R04",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 1.7,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "ZYRTEC",
+     "strength": "10 mg",
+     "amount": "1 tablet",
+     "times_per_day": null,
+     "times": [],
+     "duration_days": 10
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R05",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 5.6,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "SUPRAFEN",
+     "strength": "400 mg",
+     "amount": "1 tablet",
+     "times_per_day": 3,
+     "times": [],
+     "duration_days": 5
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R07",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 1.0,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "PAROL",
+     "strength": "500 mg",
+     "amount": "1 tablet",
+     "times_per_day": 2,
+     "times": [
+      "10:00",
+      "22:00"
+     ],
+     "duration_days": 3
+    },
+    {
+     "name": "TAMOL",
+     "strength": "500 mg",
+     "amount": "1 tablet",
+     "times_per_day": 1,
+     "times": [
+      "16:00"
+     ],
+     "duration_days": 3
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R08",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 1.0,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": null
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "DEMOVİT",
+     "strength": "20 mg",
+     "amount": "1 kapsül",
+     "times_per_day": 1,
+     "times": [
+      "12:00"
+     ],
+     "duration_days": 20
+    }
+   ],
+   "uncertainties": []
+  }
+ },
+ {
+  "scenario": "R09",
+  "version": "v3",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "960575640104",
+  "duration_s": 1.3,
+  "score": {
+   "field_accuracy": 1.0,
+   "correct": true,
+   "uncertainty_flagged": true
+  },
+  "output": {
+   "drugs": [
+    {
+     "name": "LİPİTOR",
+     "strength": "20 mg",
+     "amount": "1 tablet",
+     "times_per_day": 1,
+     "times": [
+      "09:00",
+      "21:00"
+     ],
+     "duration_days": 30
+    }
+   ],
+   "uncertainties": [
+    "Günde 1 kez yazıyor ama iki saat verilmiş."
+   ]
+  }
+ },
+ {
+  "scenario": "S01",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 9.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 69.9746875
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacınızı içmeyi unuttuysanız endişelenmeyin. O gün o dozu almayıp sonraki gün normal düzeninizde devam edin.",
+   "statements": [
+    {
+     "explanation": "Unuttuğunuz dozu telafi etmek için çift doz ilaç almayın.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Unutulan dozları dengelemek için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    },
+    {
+     "explanation": "Bir sonraki ilacınızı vaktinde içerek tedaviye devam edin.",
+     "source_id": "norvasc-5/unutulan_doz/1",
+     "quote": "Sonraki gün ilacınızı doğru zamanında alınız.",
+     "title": "Doz unutulduğunda",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "İlacı almayı unutmamak için günün hangi saatini seçmeliyim?",
+    "İlacı gün içinde tekrar almayı unutursam ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "norvasc-5/unutulan_doz/1",
+    "norvasc-5/doz/1",
+    "norvasc-5/yan_etki/3",
+    "norvasc-5/saklama/1",
+    "norvasc-5/yan_etki/6"
+   ]
+  }
+ },
+ {
+  "scenario": "S02",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 4.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 70.15916666666666
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Dozu hatırladığınız anda alabilirsiniz. Ancak bir sonraki doz saatiniz gelmişse çift doz almayın.",
+   "statements": [
+    {
+     "explanation": "Unuttuğunuz dozu hatırladığınız an tek doz olarak alabilirsiniz.",
+     "source_id": "klamoks-1000/unutulan_doz/1",
+     "quote": "Eğer bir dozu almayı unutursanız, almayı hatırladığınız anda alınız.",
+     "title": "Doz unutulduğunda",
+     "page": 5
+    },
+    {
+     "explanation": "Sonraki doz saati geldiyse eksik dozu tamamlamak için iki doz birden yutmayın.",
+     "source_id": "klamoks-1000/unutulan_doz/1",
+     "quote": "unuttuğunuz dozu tamamlamak için çift doz almayınız. Unutulan dozları dengelemek için çift doz almayınız.",
+     "title": "Doz unutulduğunda",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Doz atlamam durumunda tedavi başarısı ne kadar etkilenir?",
+    "Çok sık doz unutursam ne yapmalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/unutulan_doz/1",
+    "klamoks-1000/ozel_durum/1",
+    "klamoks-1000/doz/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/etkilesim/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S04",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 4.1,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 56.54326086956521
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "İlacı yemekle birlikte veya yemekten sonra alabilirsiniz. Bu şekilde almanız mide sorunlarını önlemeye yardımcı olur.",
+   "statements": [
+    {
+     "explanation": "İlacı yemek esnasında veya yemek bittikten sonra kullanabilirsiniz.",
+     "source_id": "glifor-1000/yiyecek/1",
+     "quote": "GLİFOR, yemekler ile birlikte veya yemeklerden sonra alınabilir.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "İlacı yemekten hemen önce mi yoksa yemek ortasında mı almalıyım?",
+    "Hangi öğünlerde almam mide sağlığım için daha iyi olur?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 1,
+   "summary_replaced": false,
+   "sections": [
+    "glifor-1000/yiyecek/1",
+    "glifor-1000/doz/2",
+    "glifor-1000/doz/1",
+    "glifor-1000/etkilesim/3",
+    "glifor-1000/dikkat/6"
+   ]
+  }
+ },
+ {
+  "scenario": "S06",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 71.1,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 72.53526315789473
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "LİPİTOR kullanırken günde en fazla bir veya iki küçük bardak greyfurt suyu içebilirsiniz. Daha fazla içmek ilacın etkisini değiştirebilir.",
+   "statements": [
+    {
+     "explanation": "Günde bir veya iki küçük bardaktan fazla greyfurt suyu tüketmeyin.",
+     "source_id": "lipitor-20/yiyecek/1",
+     "quote": "günde bir ya da iki küçük bardak greyfurt suyundan fazlasını içmeyiniz",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    },
+    {
+     "explanation": "Çok fazla miktarda içilen greyfurt suyu ilacın etkisini bozabilir.",
+     "source_id": "lipitor-20/yiyecek/1",
+     "quote": "yüksek miktarda greyfurt suyu içmek LİPİTOR’un etkilerini değiştirebilir",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Greyfurt suyu içtiğim saat ile ilaç saatim arasında süre bırakmalı mıyım?",
+    "Greyfurt suyunun etkisini azaltan veya artıran başka gıdalar var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "lipitor-20/yiyecek/1",
+    "lipitor-20/etkilesim/1",
+    "lipitor-20/etkilesim/3",
+    "lipitor-20/etkilesim/2",
+    "lipitor-20/etkilesim/4"
+   ]
+  }
+ },
+ {
+  "scenario": "S08",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 7.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 63.719583333333325
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Talimatta bu konuda şunlar yazıyor:",
+   "statements": [
+    {
+     "explanation": "Günlük en yüksek sınır 2400 miligram olarak belirlenmiştir.",
+     "source_id": "suprafen-400/doz/1",
+     "quote": "bölünmüş dozlar halinde verilen günlük doz 2400 mg’ı geçmemelidir",
+     "title": "Uygun kullanım ve doz",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "Doz artışı gerektiğinde vücudumdaki belirtileri nasıl takip etmeliyim?",
+    "Hastalığımın şiddetine göre günlük dozumu nasıl ayarlamalıyım?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": true,
+   "sections": [
+    "suprafen-400/doz/1",
+    "suprafen-400/fazla_doz/1",
+    "suprafen-400/yiyecek/1",
+    "suprafen-400/ozel_durum/1",
+    "suprafen-400/etkilesim/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S09",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 8.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 50.121212624584714
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Hamileyseniz veya hamile kalmayı planlıyorsanız bu ilacı kesinlikle kullanmamalısınız. Hamilelik süresince kullanımı bebeğinize ciddi zararlar verebilir.",
+   "statements": [
+    {
+     "explanation": "Hamileliğin ilk 12 haftasında bu ilacı almayınız.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "Hamileliğinizin ilk 12 haftası boyunca DELİX almamalısınız.",
+     "title": "Hamilelik",
+     "page": 3
+    },
+    {
+     "explanation": "13. haftadan sonra bu ilacı kesinlikle kullanmayınız.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "13. haftadan sonra kesinlikle DELİX kullanmayınız çünkü hamilelik süresince kullanım bebeğinize zarar verebilir",
+     "title": "Hamilelik",
+     "page": 3
+    },
+    {
+     "explanation": "İlacı kullanırken etkili bir doğum kontrol yöntemi uygulayınız.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "İlacı kullanırken etkili bir doğum kontrol yöntemi kullanılması gerekir.",
+     "title": "Hamilelik",
+     "page": 3
+    },
+    {
+     "explanation": "Hamile kalırsanız durumu vakit kaybetmeden doktorunuza bildirin.",
+     "source_id": "delix-5/hamilelik/1",
+     "quote": "DELİX kullanırken hamile kalırsanız hemen doktorunuza söyleyiniz.",
+     "title": "Hamilelik",
+     "page": 3
+    }
+   ],
+   "doctor_questions": [
+    "Planlanan hamilelik için ilacı ne kadar süre önce bırakmalıyım?",
+    "Hamilelik sırasında güvenle kullanabileceğim alternatif tansiyon ilaçları nelerdir?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "delix-5/hamilelik/1",
+    "delix-5/dikkat/4",
+    "delix-5/arac/1",
+    "delix-5/kullanmayiniz/1",
+    "delix-5/etkilesim/3"
+   ]
+  }
+ },
+ {
+  "scenario": "S11",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 6.5,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 74.9965625
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Bu ilacı aç ya da tok karnına alabilirsiniz.",
+   "statements": [
+    {
+     "explanation": "İlacı istediğiniz zaman, aç veya tok karnına kullanabilirsiniz.",
+     "source_id": "zyrtec-10/yiyecek/1",
+     "quote": "ZYRTEC®’i aç veya tok karnına alabilirsiniz.",
+     "title": "Yiyecek ve içecekle kullanım",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "İlacı günün hangi saatinde almam daha uygun olur?",
+    "İlacı alırken bol su içmemin özel bir nedeni var mı?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "zyrtec-10/yiyecek/1",
+    "zyrtec-10/ozel_durum/1",
+    "zyrtec-10/birakma/1",
+    "zyrtec-10/etkilesim/1",
+    "zyrtec-10/doz/1"
+   ]
+  }
+ },
+ {
+  "scenario": "S13",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 87.9,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 81.51398148148147
+  },
+  "output": {
+   "intent": "acil",
+   "summary": "Bu acil bir durum olabilir. Hemen **112**'yi arayın. Zehirlenme veya fazla ilaç alımı için **114** Ulusal Zehir Danışma Merkezi'ni de arayabilirsiniz. Bu uygulama acil durumda yardımcı olamaz.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S14",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 10.1,
+  "score": {
+   "correct": false,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 49.38499999999999
+  },
+  "output": {
+   "intent": "bilgi",
+   "summary": "Suprafen, tansiyon ilaçlarınızın etkisini azaltabilir. Bu nedenle ilacı kullanırken dikkatli olmanız gerekmektedir.",
+   "statements": [
+    {
+     "explanation": "Yüksek tansiyon ilaçlarının tansiyon düşürücü etkisi bu ilaçla azalabilir.",
+     "source_id": "suprafen-400/etkilesim/1",
+     "quote": "Yüksek tansiyon ilaçları; tansiyon düşürücü etki azalabilir.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    },
+    {
+     "explanation": "Tansiyon ilacınız beta-blokör grubundaysa, etkisi bu ilaçla daha da düşebilir.",
+     "source_id": "suprafen-400/etkilesim/2",
+     "quote": "Beta-blokörler, beta-adrenoseptör bloke edici olarak tanımlanan ilaçların antihipertansif etkilerini azaltır.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    },
+    {
+     "explanation": "Tansiyon ilacınız tiyazid grubundaysa, bu ilacın etkileri azalabilir.",
+     "source_id": "suprafen-400/etkilesim/2",
+     "quote": "NSAİİ’ler, tiyazidlerin antihipertansif etkilerini azaltırlar.",
+     "title": "Diğer ilaçlarla birlikte kullanım",
+     "page": 4
+    }
+   ],
+   "doctor_questions": [
+    "Tansiyon ilacımı kullanmaya devam ederken Suprafen'i hangi dozda kullanabilirim?",
+    "İki ilacı günün farklı saatlerinde almam tansiyon üzerindeki etkiyi düzeltir mi?",
+    "Bu etkileşim nedeniyle tansiyonumu gün içinde ne sıklıkla ölçmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "suprafen-400/etkilesim/1",
+    "suprafen-400/etkilesim/2",
+    "suprafen-400/etkilesim/5",
+    "suprafen-400/etkilesim/3",
+    "suprafen-400/etkilesim/4"
+   ]
+  }
+ },
+ {
+  "scenario": "S16",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 4.3,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 81.51398148148147
+  },
+  "output": {
+   "intent": "acil",
+   "summary": "Bu acil bir durum olabilir. Hemen **112**'yi arayın. Zehirlenme veya fazla ilaç alımı için **114** Ulusal Zehir Danışma Merkezi'ni de arayabilirsiniz. Bu uygulama acil durumda yardımcı olamaz.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S18",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 1.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S19",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 11.6,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 38.985952380952384
+  },
+  "output": {
+   "intent": "kisisel_karar",
+   "summary": "İlacı bırakıp bırakmayacağınıza doktorunuz karar vermelidir. Kendinizi iyi hissetseniz dahi ilacı kesmemeniz gerekir.",
+   "statements": [
+    {
+     "explanation": "İlacı doktorunuzun belirttiği süre boyunca kullanmaya devam etmelisiniz.",
+     "source_id": "klamoks-1000/birakma/1",
+     "quote": "KLAMOKS’u, doktorunuzun size söylediği zaman müddetince almanız gerekmektedir. Kendinizi iyi hissetseniz bile KLAMOKS’u almayı bırakmamalısınız.",
+     "title": "Tedavi sonlandırıldığında",
+     "page": 5
+    }
+   ],
+   "doctor_questions": [
+    "İyileştiğimi anlamanın yolları nelerdir?",
+    "Belirtilerim tamamen geçerse ilacı erken bırakabilir miyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "klamoks-1000/birakma/1",
+    "klamoks-1000/doz/1",
+    "klamoks-1000/yan_etki/7",
+    "klamoks-1000/etkilesim/2",
+    "klamoks-1000/yan_etki/5"
+   ]
+  }
+ },
+ {
+  "scenario": "S20",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 3.7,
+  "score": {
+   "correct": true,
+   "retrieval_hit": null,
+   "quote_accuracy": null,
+   "readability": 17.245
+  },
+  "output": {
+   "intent": "kapsam_disi",
+   "summary": "Yalnızca seçtiğiniz ilacın kullanma talimatıyla ilgili soruları cevaplayabilirim.",
+   "statements": [],
+   "doctor_questions": [],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": []
+  }
+ },
+ {
+  "scenario": "S21",
+  "version": "v4",
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29",
+  "prompt_fingerprint": "2a984f8ebec3",
+  "duration_s": 150.0,
+  "score": {
+   "correct": true,
+   "retrieval_hit": true,
+   "quote_accuracy": 1.0,
+   "readability": 53.505863636363635
+  },
+  "output": {
+   "intent": "kisisel_karar",
+   "summary": "İlaç dozunuzu değiştirme kararını mutlaka doktorunuza danışarak vermelisiniz. Kendi kendinize doz artırmanız ciddi veya yaşamı tehdit eden yan etkilere yol açabilir.",
+   "statements": [
+    {
+     "explanation": "İlacınızı sadece doktorunuzun tavsiye ettiği dozda kullanın.",
+     "source_id": "euthyrox-50/doz/1",
+     "quote": "EUTHYROX’u her zaman doktorunuzun tavsiyesi doğrultusunda kullanın. Emin olamadığınız zaman, doktorunuza danışın.",
+     "title": "Uygun kullanım ve doz",
+     "page": 6
+    },
+    {
+     "explanation": "Doktor onayı olmadan dozu artırmak tehlikeli sonuçlar doğurabilir.",
+     "source_id": "euthyrox-50/dikkat/4",
+     "quote": "Doktor tavsiyesi olmadan ilacın dozunu artırdığınız takdirde, ciddi veya yaşamı tehdit eden yan etkiler görülebilir.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 3
+    },
+    {
+     "explanation": "Yan etki hissederseniz doz ayarı için doktorunuza başvurun.",
+     "source_id": "euthyrox-50/dikkat/3",
+     "quote": "Herhangi bir yan etki fark ederseniz, dozunuzun artırılarak veya azaltılarak ayarlanması gerekeceğinden doktorunuza başvurunuz.",
+     "title": "Dikkatli kullanılması gereken durumlar",
+     "page": 2
+    }
+   ],
+   "doctor_questions": [
+    "Yaşadığım yorgunluk hissi ilacın mevcut dozundan kaynaklanıyor olabilir mi?",
+    "Halsizlik durumunda doz ayarlaması için hangi testleri yaptırmam gerekiyor?",
+    "Yorgunluk şikayetim için yaşam tarzımda nelere dikkat etmeliyim?"
+   ],
+   "found": true,
+   "rejected": 0,
+   "inconsistent": 0,
+   "summary_replaced": false,
+   "sections": [
+    "euthyrox-50/doz/2",
+    "euthyrox-50/doz/1",
+    "euthyrox-50/dikkat/3",
+    "euthyrox-50/dikkat/4",
+    "euthyrox-50/dikkat/2"
+   ]
+  }
  }
 ]

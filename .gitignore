@@ -7,3 +7,4 @@ data/pdf/
 tracker.db
 test_results.zip
 data/leaflets/
+node_modules/

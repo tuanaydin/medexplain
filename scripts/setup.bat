@@ -14,11 +14,12 @@ if errorlevel 1 (
   echo Python 3.12 veya ustu gerekli. Kurduktan sonra .venv klasorunu silip yeniden deneyin.
   exit /b 1
 )
-if not exist ".venv\installed.txt" (
+fc /b requirements.txt ".venv\installed.txt" >nul 2>nul
+if errorlevel 1 (
   echo Paketler kuruluyor, birkac dakika surebilir...
   ".venv\Scripts\python.exe" -m pip install -q -r requirements.txt
   if errorlevel 1 exit /b 1
-  echo ok> ".venv\installed.txt"
+  copy /y requirements.txt ".venv\installed.txt" >nul
 )
 if not exist ".env" (
   copy ".env.example" ".env" >nul

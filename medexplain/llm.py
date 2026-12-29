@@ -15,6 +15,7 @@ from pydantic import BaseModel
 
 load_dotenv()
 MAX_ATTEMPTS = 3
+GEMINI_TIMEOUT_S = 60
 
 
 class LLMError(RuntimeError):
@@ -67,10 +68,13 @@ def _rate_limit_error(details: object) -> RateLimitError:
 
 
 def _gemini(system_prompt: str, content: str, schema: dict) -> str:
+    import httpx2  # google-genai bağlantı hatalarını bu kütüphaneyle bildirir
     from google import genai
     from google.genai import errors, types
 
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    client = genai.Client(
+        api_key=os.environ["GEMINI_API_KEY"], http_options=types.HttpOptions(timeout=int(GEMINI_TIMEOUT_S * 1000))
+    )
     try:
         response = client.models.generate_content(
             model=model_name(),
@@ -84,7 +88,13 @@ def _gemini(system_prompt: str, content: str, schema: dict) -> str:
             raise _rate_limit_error(e.details) from e
         if e.code in (500, 503):
             raise _TransientError("Gemini şu anda yanıt vermiyor.") from e
+        if e.code == 504:
+            raise _TransientError("Gemini zamanında cevap vermedi.") from e
         raise LLMError(f"Gemini hatası ({e.code}): {e.message}") from e
+    except httpx2.TimeoutException as e:
+        raise _TransientError(f"Gemini {GEMINI_TIMEOUT_S} saniye içinde cevap vermedi.") from e
+    except httpx2.TransportError as e:
+        raise _TransientError("Gemini bağlantısı kurulamadı veya koptu. İnternet bağlantınızı kontrol edin.") from e
     return response.text or ""
 
 
@@ -125,7 +135,9 @@ def generate(system_prompt: str, content: str, schema: type[BaseModel]) -> BaseM
         except _TransientError as e:
             error = LLMError(str(e))
             if n < MAX_ATTEMPTS - 1:
-                time.sleep(5 * 3**n)
+                wait = 5 * 3**n
+                print(f"{e} {wait} saniye sonra yeniden denenecek ({n + 2}/{MAX_ATTEMPTS}).", flush=True)
+                time.sleep(wait)
         except ValueError:  # boş ya da şemaya uymayan çıktı
             error = InvalidOutputError("Model geçerli bir cevap üretemedi.")
     raise error

@@ -4,5 +4,5 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-".venv\Scripts\python.exe" -m streamlit run app.py
+".venv\Scripts\python.exe" api.py
 pause

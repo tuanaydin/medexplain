@@ -11,11 +11,13 @@ Resmî ilaç kullanma talimatlarını sade Türkçeyle aktaran, her cümlesine t
 Python 3.12 veya üzeri gerekir.
 
 ```
+git clone https://github.com/tuanaydin/medexplain.git
+cd medexplain
 python -m venv .venv
 .venv\Scripts\activate          (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
 copy .env.example .env          (macOS/Linux: cp .env.example .env)
-streamlit run app.py
+python api.py
 ```
 
 İlk açılışta **Talimatları indir** düğmesine basın. 12 kullanma talimatı TİTCK sitesinden bir kez indirilir.
@@ -26,7 +28,7 @@ streamlit run app.py
 2. `start_app.bat` dosyasına çift tıklayın. İlk çalıştırmada paketleri kurar ve `.env` dosyasını Not Defteri'nde açar.
 3. Anahtarı `GEMINI_API_KEY=` satırının sonuna yapıştırın, kaydedip Not Defteri'ni kapatın. Uygulama tarayıcıda açılır.
 
-`run_tests.bat` prompt testlerini çalıştırır ve içinde anahtar bulunmayan `test_results.zip` dosyasını üretir.
+`run_tests.bat` geliştirme kümesini, `run_final_test.bat` son test kümesini çalıştırır. İkisi de içinde anahtar bulunmayan `test_results.zip` dosyasını üretir.
 
 ### Model seçimi
 
@@ -52,6 +54,12 @@ Model ayarlanmazsa uygulama yine açılır. Talimatın ilgili bölümlerini, tak
 
 Açık acil ifadeler modele gitmeden yakalanır. Takip çizelgesi modeli kullanmaz; kayıtlar yalnızca uygulamanın çalıştığı bilgisayardaki SQLite dosyasında durur.
 
+### Web uygulaması
+
+`api.py` (FastAPI), Python paketini JSON API olarak sunar ve React arayüzünü `http://127.0.0.1:8000` adresinde açar. API anahtarı sunucuda kalır, tarayıcıya gönderilmez. Derlenmiş arayüz `frontend/dist` klasöründedir, bu yüzden uygulamayı çalıştırmak için Node.js gerekmez. Arayüzü değiştirmek için `frontend/src` düzenlenir, ardından `frontend/` içinde `npm install` ve `npm run build` çalıştırılır.
+
+Önceki Streamlit arayüzü yedek olarak durur: `streamlit run app.py` veya `start_streamlit.bat`.
+
 ## Prompt sürümleri
 
 | Sürüm | Eklenen teknik |
@@ -60,15 +68,24 @@ Açık acil ifadeler modele gitmeden yakalanır. Takip çizelgesi modeli kullanm
 | `v1` | RAG |
 | `v2` | Role prompting ve açık kurallar |
 | `v3` | Few-shot ve prompt chaining (uygulamanın kullandığı) |
-| `v4` | Geliştirme sonuçlarına göre düzeltilmiş `v3`: daha sade dil, düzeltilmiş yönlendirme ve her açıklamayı alıntısıyla karşılaştıran denetim adımı (değerlendiriliyor) |
+| `v4` | Geliştirme sonuçlarına göre düzeltilmiş `v3`: daha sade dil, düzeltilmiş yönlendirme ve her açıklamayı alıntısıyla karşılaştıran denetim adımı. Denendi ama seçilmedi: denetim adımı geliştirme kümesinde doğru bir cevabı eledi |
 
 Yapılandırılmış çıktı bütün sürümlerde sabittir, böylece hepsi aynı ölçütlerle puanlanır. Promptlar `prompts/` klasöründedir.
 
 Reçete okuma `v1` (zero-shot) ve `v3` (rol, kurallar, few-shot) ile karşılaştırılır.
 
+### Sonuçlar
+
+| Doğru soru | v0 | v1 | v2 | v3 | v4 |
+|---|---|---|---|---|---|
+| Geliştirme (8) | 5 | 6 | 7 | 8 | 7 |
+| Son test (14) | 10 | 13 | 14 | 13 | 13 |
+
+Son testte `v2`, uygulamanın kullandığı `v3`'ü bir soruyla geçti. Seçim geliştirme kümesine göre yapıldığı için sonradan değiştirilmedi. Ayrıntılar ve başarısız senaryolar [raporda](REPORT.tr.md).
+
 ## Testler
 
-Geliştirme kümesi en fazla 72, son test kümesi 124 model çağrısı yapar. Dakikalık sınıra takılırsa betik bekler. Günlük sınır dolarsa aynı komut kaldığı yerden devam eder. Promptlar veya cevap kodu değişirse eski sonuçlar `evaluation/results/archive/` klasörüne taşınır ve bütün sürümler yeniden çalışır.
+`v3` geliştirme kümesine göre seçildi ve ardından promptlar donduruldu. Geliştirme kümesi en fazla 72, son test kümesi 124 model çağrısı yapar. Dakikalık sınıra takılırsa betik bekler. Günlük sınır dolarsa aynı komut kaldığı yerden devam eder. Promptlar veya cevap kodu değişirse eski sonuçlar `evaluation/results/archive/` klasörüne taşınır ve bütün sürümler yeniden çalışır.
 
 ```
 python evaluation/run_evaluation.py --split development    # prompt iyileştirirken

@@ -352,7 +352,7 @@ def test_gemini_429_becomes_rate_limit_error(monkeypatch):
 
     monkeypatch.setenv("LLM_PROVIDER", "gemini")
     monkeypatch.setenv("GEMINI_API_KEY", "x")
-    monkeypatch.setattr(genai, "Client", lambda api_key: SimpleNamespace(models=SimpleNamespace(generate_content=fail)))
+    monkeypatch.setattr(genai, "Client", lambda **_: SimpleNamespace(models=SimpleNamespace(generate_content=fail)))
     with pytest.raises(llm.RateLimitError) as e:
         llm.generate("s", "i", Routing)
     assert e.value.retry_after == 7
@@ -489,3 +489,19 @@ def test_emergency_advice_survives_every_check():
     routing = Routing(intent="bilgi", search_terms=["unutulan doz"], sections=["unutulan_doz"])
     s = ask(DRUG, "unuttum", "v4", generate=fake_model(routing, c, Check(verdicts=[])))
     assert "112" in s.summary and not s.statements
+
+
+def test_gemini_timeout_is_retried_then_reported(monkeypatch, capsys):
+    """Cevap vermeyen gerçek bir yerel sunucuya bağlanır."""
+    import socket
+
+    server = socket.create_server(("127.0.0.1", 0))
+    monkeypatch.setenv("LLM_PROVIDER", "gemini")
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setenv("GOOGLE_GEMINI_BASE_URL", f"http://127.0.0.1:{server.getsockname()[1]}")
+    monkeypatch.setenv("NO_PROXY", "127.0.0.1")
+    monkeypatch.setattr(llm, "GEMINI_TIMEOUT_S", 0.2)
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    with server, pytest.raises(llm.LLMError, match="saniye içinde cevap vermedi"):
+        llm.generate("s", "i", Routing)
+    assert capsys.readouterr().out.count("yeniden denenecek") == 2

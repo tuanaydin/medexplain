@@ -13,11 +13,13 @@ The interface and prompts are in Turkish because the source leaflets are in Turk
 Requires Python 3.12 or later.
 
 ```
+git clone https://github.com/tuanaydin/medexplain.git
+cd medexplain
 python -m venv .venv
 .venv\Scripts\activate          (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
 copy .env.example .env          (macOS/Linux: cp .env.example .env)
-streamlit run app.py
+python api.py
 ```
 
 On first launch, press **Talimatları indir** (Download leaflets). The app downloads 12 leaflets once from the website of TİTCK, the Turkish Medicines and Medical Devices Agency.
@@ -28,7 +30,7 @@ On first launch, press **Talimatları indir** (Download leaflets). The app downl
 2. Double-click `start_app.bat`. On the first run it installs the packages and opens `.env` in Notepad.
 3. Paste the key after `GEMINI_API_KEY=`, save and close Notepad. The app opens in the browser.
 
-`run_tests.bat` runs the prompt evaluation and writes `test_results.zip`, which does not contain the key.
+`run_tests.bat` runs the development set and `run_final_test.bat` the final test set. Both write `test_results.zip`, which does not contain the key.
 
 ### Choosing a model
 
@@ -54,6 +56,12 @@ The app still opens if no model is configured. It shows the relevant leaflet sec
 
 Explicit emergency phrases are caught before any model call. The tracker does not use the model, and its records stay in a SQLite file on the machine running the app.
 
+### Web app
+
+`api.py` (FastAPI) exposes the Python package as a JSON API and serves the React interface at `http://127.0.0.1:8000`. The API key stays on the server and is never sent to the browser. The built interface is in `frontend/dist`, so running the app does not require Node.js. To change the interface, edit `frontend/src`, then run `npm install` and `npm run build` in `frontend/`.
+
+An earlier Streamlit interface is kept as a backup: `streamlit run app.py` or `start_streamlit.bat`.
+
 ## Prompt versions
 
 | Version | Technique added |
@@ -62,13 +70,22 @@ Explicit emergency phrases are caught before any model call. The tracker does no
 | `v1` | RAG |
 | `v2` | Role prompting and explicit rules |
 | `v3` | Few-shot and prompt chaining (used by the app) |
-| `v4` | `v3` revised after the development results: plainer language, corrected routing, and a model step that checks each explanation against its quote (being evaluated) |
+| `v4` | `v3` revised after the development results: plainer language, corrected routing, and a model step that checks each explanation against its quote. Tried but not selected: the check step rejected a correct answer in the development set |
 
 Structured output is the same in every version, so all versions are scored with the same metrics. The prompts are in `prompts/`. Prescription reading is compared between `v1` (zero-shot) and `v3` (role, rules, few-shot).
 
+### Results
+
+| Correct questions | v0 | v1 | v2 | v3 | v4 |
+|---|---|---|---|---|---|
+| Development (8) | 5 | 6 | 7 | 8 | 7 |
+| Final test (14) | 10 | 13 | 14 | 13 | 13 |
+
+In the final test `v2` beat `v3`, the version used by the app, by one question. The choice was made on the development set and was not changed afterwards. Details and failed scenarios are in the [report](REPORT.md).
+
 ## Tests
 
-The development set makes at most 72 model calls and the final test set at most 124. If a per-minute limit is hit, the script waits. If the daily limit runs out, the same command continues where it stopped. If the prompts or the answer code change, older results move to `evaluation/results/archive/` and every version runs again.
+`v3` was selected from the development set and the prompts were then frozen. The development set makes at most 72 model calls and the final test set at most 124. If a per-minute limit is hit, the script waits. If the daily limit runs out, the same command continues where it stopped. If the prompts or the answer code change, older results move to `evaluation/results/archive/` and every version runs again.
 
 ```
 python evaluation/run_evaluation.py --split development    # development set, while improving prompts

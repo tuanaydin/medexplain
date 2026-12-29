@@ -1,4 +1,4 @@
- @echo off
+@echo off
 rem Kullanim: run_tests.bat  (gelistirme kumesi)  ya da  run_tests.bat final_test
 call "%~dp0scripts\setup.bat"
 if errorlevel 1 (
